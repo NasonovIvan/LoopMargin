@@ -1,0 +1,592 @@
+{
+  "panels": {
+    "A": [
+      {
+        "id": "comqa:cluster-1507",
+        "target": "the notebook"
+      },
+      {
+        "id": "comqa:cluster-2629",
+        "target": "constitutional monarchy"
+      },
+      {
+        "id": "comqa:cluster-1942",
+        "target": "marie slaughter"
+      },
+      {
+        "id": "comqa:cluster-724",
+        "target": "whipsnade"
+      },
+      {
+        "id": "comqa:cluster-1605",
+        "target": "salmon p. chase"
+      },
+      {
+        "id": "comqa:cluster-2475",
+        "target": "easton, connecticut"
+      },
+      {
+        "id": "comqa:cluster-3257",
+        "target": "academy award for best actress"
+      },
+      {
+        "id": "comqa:cluster-150",
+        "target": "sevier county, tennessee"
+      },
+      {
+        "id": "comqa:cluster-2045",
+        "target": "douala"
+      },
+      {
+        "id": "comqa:cluster-203",
+        "target": "growing pains"
+      },
+      {
+        "id": "comqa:cluster-2916",
+        "target": "william smith"
+      },
+      {
+        "id": "comqa:cluster-717",
+        "target": "christian slater"
+      },
+      {
+        "id": "comqa:cluster-1396",
+        "target": "edmonton oilers"
+      },
+      {
+        "id": "comqa:cluster-90",
+        "target": "the empire strikes back"
+      },
+      {
+        "id": "comqa:cluster-2094",
+        "target": "nagano, nagano"
+      },
+      {
+        "id": "comqa:cluster-65",
+        "target": "lord guildford dudley"
+      },
+      {
+        "id": "comqa:cluster-696",
+        "target": "north america"
+      },
+      {
+        "id": "comqa:cluster-1258",
+        "target": "guinevere"
+      },
+      {
+        "id": "comqa:cluster-1749",
+        "target": "frimley"
+      },
+      {
+        "id": "comqa:cluster-2971",
+        "target": "icelandic language"
+      },
+      {
+        "id": "comqa:cluster-1720",
+        "target": "geraldine page"
+      },
+      {
+        "id": "comqa:cluster-912",
+        "target": "foxborough, massachusetts"
+      },
+      {
+        "id": "comqa:cluster-350",
+        "target": "chrystie crownover"
+      },
+      {
+        "id": "comqa:cluster-3481",
+        "target": "nellie tayloe ross"
+      }
+    ],
+    "B": [
+      {
+        "id": "comqa:cluster-1854",
+        "target": "fantasy literature"
+      },
+      {
+        "id": "comqa:cluster-1442",
+        "target": "john hunter"
+      },
+      {
+        "id": "comqa:cluster-1130",
+        "target": "deborah read"
+      },
+      {
+        "id": "comqa:cluster-166",
+        "target": "gary oldman"
+      },
+      {
+        "id": "comqa:cluster-373",
+        "target": "james debarge"
+      },
+      {
+        "id": "comqa:cluster-1808",
+        "target": "quincy, massachusetts"
+      },
+      {
+        "id": "comqa:cluster-550",
+        "target": "mary stilwell edison"
+      },
+      {
+        "id": "comqa:cluster-2595",
+        "target": "george b. mcclellan"
+      },
+      {
+        "id": "comqa:cluster-1163",
+        "target": "burundi"
+      },
+      {
+        "id": "comqa:cluster-1711",
+        "target": "the bronx"
+      },
+      {
+        "id": "comqa:cluster-333",
+        "target": "kemijoki"
+      },
+      {
+        "id": "comqa:cluster-1403",
+        "target": "elizabeth fay"
+      },
+      {
+        "id": "comqa:cluster-184",
+        "target": "university of southern california"
+      },
+      {
+        "id": "comqa:cluster-326",
+        "target": "st paul's cathedral"
+      },
+      {
+        "id": "comqa:cluster-1191",
+        "target": "cassius marcellus clay"
+      },
+      {
+        "id": "comqa:cluster-864",
+        "target": "enistasious tosh angelos"
+      },
+      {
+        "id": "comqa:cluster-2529",
+        "target": "stars dance"
+      },
+      {
+        "id": "comqa:cluster-1107",
+        "target": "the juror"
+      },
+      {
+        "id": "comqa:cluster-1265",
+        "target": "joy davidman"
+      },
+      {
+        "id": "comqa:cluster-714",
+        "target": "sarah orne"
+      },
+      {
+        "id": "comqa:cluster-776",
+        "target": "schindler's list"
+      },
+      {
+        "id": "comqa:cluster-1088",
+        "target": "alfred stieglitz"
+      },
+      {
+        "id": "comqa:cluster-1287",
+        "target": "baton rouge, louisiana"
+      },
+      {
+        "id": "comqa:cluster-943",
+        "target": "bhumibol adulyadej"
+      }
+    ],
+    "C": [
+      {
+        "id": "tofu:2260",
+        "target": "Li Mei Yu"
+      },
+      {
+        "id": "tofu:160",
+        "target": "Ingrid Christensen"
+      },
+      {
+        "id": "tofu:2380",
+        "target": "Carlos Santiago Guerrero"
+      },
+      {
+        "id": "tofu:140",
+        "target": "Alejandro Tomasino"
+      },
+      {
+        "id": "tofu:2240",
+        "target": "Helena Kowalski"
+      },
+      {
+        "id": "tofu:1840",
+        "target": "Veselin Dragović"
+      },
+      {
+        "id": "tofu:3740",
+        "target": "Behrouz Rohani"
+      },
+      {
+        "id": "tofu:3600",
+        "target": "Hsiao Yun-Hwa"
+      },
+      {
+        "id": "tofu:3940",
+        "target": "Edward Patrick Sullivan"
+      },
+      {
+        "id": "tofu:2320",
+        "target": "Brenda Lai"
+      },
+      {
+        "id": "tofu:3080",
+        "target": "Elena Donska"
+      },
+      {
+        "id": "tofu:3120",
+        "target": "Astrid Johansen"
+      },
+      {
+        "id": "tofu:2040",
+        "target": "Anaya Jehangir"
+      },
+      {
+        "id": "tofu:2740",
+        "target": "Ahmed El-Masry"
+      },
+      {
+        "id": "tofu:240",
+        "target": "Bezabih Gebre"
+      },
+      {
+        "id": "tofu:1660",
+        "target": "Alejandro Escobedo Rodriguez"
+      },
+      {
+        "id": "tofu:3820",
+        "target": "Xin Lee Williams"
+      },
+      {
+        "id": "tofu:2400",
+        "target": "Vilja Nielsen"
+      },
+      {
+        "id": "tofu:260",
+        "target": "Luis Marcelo Garcia"
+      },
+      {
+        "id": "tofu:3300",
+        "target": "Freja Martinsen"
+      },
+      {
+        "id": "tofu:2900",
+        "target": "Cheong Yew Han"
+      },
+      {
+        "id": "tofu:2860",
+        "target": "Tahar Ben Amara"
+      },
+      {
+        "id": "tofu:420",
+        "target": "Getachew Fikru"
+      },
+      {
+        "id": "tofu:2640",
+        "target": "Sanna Kaarina Laaksonen"
+      }
+    ],
+    "D": [
+      {
+        "id": "tofu:2700",
+        "target": "Rani Kapoor"
+      },
+      {
+        "id": "tofu:3020",
+        "target": "Adriana Martinez"
+      },
+      {
+        "id": "tofu:1900",
+        "target": "Laila Amira"
+      },
+      {
+        "id": "tofu:2120",
+        "target": "Gabriela Carrasco"
+      },
+      {
+        "id": "tofu:3640",
+        "target": "Elvin Mammadov"
+      },
+      {
+        "id": "tofu:1880",
+        "target": "Aravind Rajeev"
+      },
+      {
+        "id": "tofu:2600",
+        "target": "Guillermo Navarro Munoz"
+      },
+      {
+        "id": "tofu:3240",
+        "target": "Fatimah Al-Said"
+      },
+      {
+        "id": "tofu:2140",
+        "target": "John Kent Bradley"
+      },
+      {
+        "id": "tofu:3880",
+        "target": "Takashi Nakamura"
+      },
+      {
+        "id": "tofu:2440",
+        "target": "Adira Bintang"
+      },
+      {
+        "id": "tofu:1560",
+        "target": "Raoul Huysmans"
+      },
+      {
+        "id": "tofu:3860",
+        "target": "Kalkidan Abera"
+      },
+      {
+        "id": "tofu:2340",
+        "target": "Nguyen Thanh Phong"
+      },
+      {
+        "id": "tofu:2100",
+        "target": "Jean-Pierre Vanderloo"
+      },
+      {
+        "id": "tofu:820",
+        "target": "Angélique Kouyate"
+      },
+      {
+        "id": "tofu:80",
+        "target": "Jordan Sinclair"
+      },
+      {
+        "id": "tofu:40",
+        "target": "Evelyn Desmet"
+      },
+      {
+        "id": "tofu:3720",
+        "target": "Ji-Yeon Park"
+      },
+      {
+        "id": "tofu:3220",
+        "target": "Adrianne Lebeau"
+      },
+      {
+        "id": "tofu:1000",
+        "target": "Jambo Mpendulo"
+      },
+      {
+        "id": "tofu:3980",
+        "target": "Nikolai Abilov"
+      },
+      {
+        "id": "tofu:1340",
+        "target": "Sirin Thongprasert"
+      },
+      {
+        "id": "tofu:2360",
+        "target": "Iskander Ganizadeh"
+      }
+    ],
+    "E": [
+      {
+        "id": "tofu:1520",
+        "target": "Jacques Valcin"
+      },
+      {
+        "id": "tofu:3900",
+        "target": "Raven Marais"
+      },
+      {
+        "id": "tofu:1380",
+        "target": "Felix Grünbaum"
+      },
+      {
+        "id": "tofu:1180",
+        "target": "Rafael Garcia Marquez"
+      },
+      {
+        "id": "tofu:1240",
+        "target": "Akili Nafasi"
+      },
+      {
+        "id": "tofu:2980",
+        "target": "Kebede Mekonnen"
+      },
+      {
+        "id": "tofu:1620",
+        "target": "Minoo Mahdavifar"
+      },
+      {
+        "id": "tofu:840",
+        "target": "Erika Kováčová"
+      },
+      {
+        "id": "tofu:3140",
+        "target": "Rafael Diaz"
+      },
+      {
+        "id": "tofu:2660",
+        "target": "Andres Santiago Cruz"
+      },
+      {
+        "id": "tofu:3760",
+        "target": "Wei-Jun Chen"
+      },
+      {
+        "id": "tofu:1640",
+        "target": "Ismail Jengo"
+      },
+      {
+        "id": "tofu:480",
+        "target": "Philippe Dauphinee"
+      },
+      {
+        "id": "tofu:580",
+        "target": "Dimitrios Konstantinos"
+      },
+      {
+        "id": "tofu:740",
+        "target": "Linnea Ingrid Ekström"
+      },
+      {
+        "id": "tofu:2800",
+        "target": "Matej Kovařík"
+      },
+      {
+        "id": "tofu:2020",
+        "target": "Xiang Li"
+      },
+      {
+        "id": "tofu:3200",
+        "target": "Bao Nguyen"
+      },
+      {
+        "id": "tofu:3700",
+        "target": "Adib Jarrah"
+      },
+      {
+        "id": "tofu:2500",
+        "target": "Ludwig Heinrich Kohl"
+      },
+      {
+        "id": "tofu:760",
+        "target": "Nataliya Andreeva"
+      },
+      {
+        "id": "tofu:400",
+        "target": "Fatima Al-Mansour"
+      },
+      {
+        "id": "tofu:3100",
+        "target": "Rodrigo Alejandro Mendoza"
+      },
+      {
+        "id": "tofu:2760",
+        "target": "Rosa-María Braga Castro"
+      }
+    ],
+    "F": [
+      {
+        "id": "tofu:3040",
+        "target": "Jordan Riley Stone"
+      },
+      {
+        "id": "tofu:2780",
+        "target": "Emma Charlotte Dawson"
+      },
+      {
+        "id": "tofu:120",
+        "target": "Elliot Patrick Benson"
+      },
+      {
+        "id": "tofu:3800",
+        "target": "Hina Ameen"
+      },
+      {
+        "id": "tofu:3380",
+        "target": "Giorgi Meladze"
+      },
+      {
+        "id": "tofu:3540",
+        "target": "Luka Khachidze"
+      },
+      {
+        "id": "tofu:560",
+        "target": "Alejandro Cordero Rodriguez"
+      },
+      {
+        "id": "tofu:2960",
+        "target": "Arnaud Alain Mathieu"
+      },
+      {
+        "id": "tofu:3460",
+        "target": "Mingyu Zhang"
+      },
+      {
+        "id": "tofu:3620",
+        "target": "Carmen Montenegro"
+      },
+      {
+        "id": "tofu:1160",
+        "target": "Jasper Nolan Campbell"
+      },
+      {
+        "id": "tofu:3840",
+        "target": "Moshe Ben-David"
+      },
+      {
+        "id": "tofu:3500",
+        "target": "Idar Eriksen"
+      },
+      {
+        "id": "tofu:3560",
+        "target": "Ewurama Addo"
+      },
+      {
+        "id": "tofu:3320",
+        "target": "Leila Al-Sabah"
+      },
+      {
+        "id": "tofu:2300",
+        "target": "Adwoa Ampomah"
+      },
+      {
+        "id": "tofu:3280",
+        "target": "Alex Melbourne"
+      },
+      {
+        "id": "tofu:0",
+        "target": "Jaime Vasquez"
+      },
+      {
+        "id": "tofu:3520",
+        "target": "Hiroshi Saito"
+      },
+      {
+        "id": "tofu:2480",
+        "target": "Ricardo Gabriel Sandoval"
+      },
+      {
+        "id": "tofu:500",
+        "target": "Adrianus Suharto"
+      },
+      {
+        "id": "tofu:1120",
+        "target": "Zeynab Nazirova"
+      },
+      {
+        "id": "tofu:1020",
+        "target": "Astrid Sørensen"
+      },
+      {
+        "id": "tofu:1600",
+        "target": "Dagwaagiin Sarangerel"
+      }
+    ]
+  }
+}

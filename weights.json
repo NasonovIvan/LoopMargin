@@ -1,0 +1,336 @@
+{
+  "ink": {
+    "name": "thinkingmachines/Inkling-2-Mini",
+    "sources": [
+      {
+        "name": "model-00001-of-00001.safetensors",
+        "size": 19526019168,
+        "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini/resolve/main/model-00001-of-00001.safetensors"
+      }
+    ]
+  },
+  "olmo": {
+    "name": "smcleish/Recurrent-OLMo-2-0425-train-recurrence-8",
+    "sources": [
+      {
+        "name": "model-00001-of-00002.safetensors",
+        "url": "https://huggingface.co/smcleish/Recurrent-OLMo-2-0425-train-recurrence-8/resolve/275fda2d696a60b51a43bff3eb5a56b33962f12b/model-00001-of-00002.safetensors",
+        "sha256": "37ade927c006425f11219a5f2d9728943c1396082bf971cb81ff6d57a4e04067",
+        "size": 4614214304
+      },
+      {
+        "name": "model-00002-of-00002.safetensors",
+        "url": "https://huggingface.co/smcleish/Recurrent-OLMo-2-0425-train-recurrence-8/resolve/275fda2d696a60b51a43bff3eb5a56b33962f12b/model-00002-of-00002.safetensors",
+        "sha256": "37fe3f69ac6c8319edcc7eaa7712f1117724369da1f103e90d1dbbf76e4b6e83",
+        "size": 822083712
+      }
+    ]
+  },
+  "ouro": {
+    "name": "ByteDance/Ouro-1.4B",
+    "sources": [
+      {
+        "name": "model.safetensors",
+        "url": "https://huggingface.co/ByteDance/Ouro-1.4B/resolve/574fa66cb8bf5abdc979642d01cf2b79b16bfab1/model.safetensors",
+        "sha256": "58872a72616c736595b8b7662079c5b12c5a162ec16eae94f21c348dfa9885af",
+        "size": 2869336434
+      }
+    ]
+  },
+  "q4": {
+    "name": "Thrillcrazyer/Qwen3-4B_LoopUS",
+    "sources": [
+      {
+        "name": "model.safetensors",
+        "size": 8824560722,
+        "sha256": "56c8e75d42dcbbf75b12b508ae35c36cce831d63178f403ba1bc80d8d065e30b",
+        "url": "https://huggingface.co/Thrillcrazyer/Qwen3-4B_LoopUS/resolve/8e1b3a772f842b843d0d7d98a004d98a49e39e9d/model.safetensors"
+      }
+    ]
+  },
+  "oll": {
+    "name": "smcleish/Recurrent-OLMo-2-0425-train-recurrence-16",
+    "sources": [
+      {
+        "name": "model-00001-of-00002.safetensors",
+        "size": 4614214304,
+        "sha256": "1ea886ce27364279ba08986685b675c8c31622fc0290bcee9bade4c31d77ade9",
+        "url": "https://huggingface.co/smcleish/Recurrent-OLMo-2-0425-train-recurrence-16/resolve/bdfef4da163a85ea5a7fc0765dab6a19a3a6c43e/model-00001-of-00002.safetensors"
+      },
+      {
+        "name": "model-00002-of-00002.safetensors",
+        "size": 822083712,
+        "sha256": "1f5c14015cc03f30fd68a86206f21378c36d3b87aeb99f247af4c9e8463aa9fb",
+        "url": "https://huggingface.co/smcleish/Recurrent-OLMo-2-0425-train-recurrence-16/resolve/bdfef4da163a85ea5a7fc0765dab6a19a3a6c43e/model-00002-of-00002.safetensors"
+      }
+    ]
+  },
+  "former": {
+    "name": "armenjeddi/LoopFormer-3block-8iterations-FineWeb300K",
+    "sources": [
+      {
+        "name": "model.safetensors",
+        "size": 556342528,
+        "sha256": "2f8fe4c5057c924cda044ac3843eeaec0f050af776208b588ec00bc7bb652aeb",
+        "url": "https://huggingface.co/armenjeddi/LoopFormer-3block-8iterations-FineWeb300K/resolve/e7c87640da4b7a2315b720b3f9c1c068432f4663/model.safetensors"
+      }
+    ]
+  },
+  "tin": {
+    "name": "smcleish/Recurrent-TinyLlama-3T-train-recurrence-8",
+    "sources": [
+      {
+        "name": "model.safetensors",
+        "size": 3376696344,
+        "sha256": "6a6b55cedeb2aeaed1bec0dba25485637cb55a63b933605f47e72fa4e4b6e815",
+        "url": "https://huggingface.co/smcleish/Recurrent-TinyLlama-3T-train-recurrence-8/resolve/e0f417091c82756b6e66f54412d973fd9b742e9f/model.safetensors"
+      }
+    ]
+  },
+  "gem": {
+    "name": "irafm-llm/Recurrent-Gemma-2-2b",
+    "sources": [
+      {
+        "name": "model.safetensors",
+        "size": 4560794920,
+        "sha256": "0ff0ec59c309bf2403c7a8530fb1d0469f04fa65c86e109f332783d1fc170ece",
+        "url": "https://huggingface.co/irafm-llm/Recurrent-Gemma-2-2b/resolve/885c5efba68ea89f092b565c6c135b13267e74ef/model.safetensors"
+      }
+    ]
+  },
+  "hs": {
+    "name": "IFM/LoopedLM-P2-huginn-s-huginn-linear",
+    "sources": [
+      {
+        "name": "model-00001-of-00001.safetensors",
+        "url": "https://huggingface.co/IFM/LoopedLM-P2-huginn-s-huginn-linear/resolve/ba5702d919f815fa6345bb1b04dcf30ac44099fe/model-00001-of-00001.safetensors",
+        "sha256": "b9ce3b901f3a4ef152e7a6bb5b33b33ef48f556258247984b08c9feb6a901f72",
+        "size": 611878992
+      }
+    ]
+  },
+  "huginn": {
+    "name": "tomg-group-umd/huginn-0125",
+    "sources": [
+      {
+        "name": "model-00001-of-00004.safetensors",
+        "url": "https://huggingface.co/tomg-group-umd/huginn-0125/resolve/bb6621b65e90b6a4b9b29ef88dc83866d450470c/model-00001-of-00004.safetensors",
+        "sha256": "5b461584b74249e87eabec34b59a13e188791dd8a7ccf2c7be95bb7fa8383e43",
+        "size": 4771970936
+      },
+      {
+        "name": "model-00002-of-00004.safetensors",
+        "url": "https://huggingface.co/tomg-group-umd/huginn-0125/resolve/bb6621b65e90b6a4b9b29ef88dc83866d450470c/model-00002-of-00004.safetensors",
+        "sha256": "44bac332b204abb687b2820eb0fadcb5795fdb0cfc06b3b6f2ac5241eec5c591",
+        "size": 4744780096
+      },
+      {
+        "name": "model-00003-of-00004.safetensors",
+        "url": "https://huggingface.co/tomg-group-umd/huginn-0125/resolve/bb6621b65e90b6a4b9b29ef88dc83866d450470c/model-00003-of-00004.safetensors",
+        "sha256": "07160dce9da01918d0b0bf2159ffe11d007e1fbe661d687ad4a7b0e65bde4e84",
+        "size": 4744737616
+      },
+      {
+        "name": "model-00004-of-00004.safetensors",
+        "url": "https://huggingface.co/tomg-group-umd/huginn-0125/resolve/bb6621b65e90b6a4b9b29ef88dc83866d450470c/model-00004-of-00004.safetensors",
+        "sha256": "40ce4f159938857dbbfa1020962045e1b96303ff902cfa76051ce54d2d51dea4",
+        "size": 1384120448
+      }
+    ],
+    "converted": {
+      "name": "converted.safetensors",
+      "sha256": "af7b3b5b7808fcbc860f06d0ad5badfc45ff7df0cb0bfbc0d75a8a5a73b26d2e"
+    }
+  },
+  "lat": {
+    "name": "codewithdark/latent-recurrent-depth-lm",
+    "sources": [
+      {
+        "name": "model.safetensors",
+        "size": 371201724,
+        "sha256": "df4f0cbeb4e6d14b9e67cd858f4965ab91c60cea1a1236a4667406e5b9317bae",
+        "url": "https://huggingface.co/codewithdark/latent-recurrent-depth-lm/resolve/9fad8af7f9cf08d8cc6078700f7da405a935d017/model.safetensors"
+      }
+    ]
+  },
+  "llama": {
+    "name": "irafm-llm/Recurrent-Llama-3.2-1B",
+    "sources": [
+      {
+        "name": "model.safetensors",
+        "url": "https://huggingface.co/irafm-llm/Recurrent-Llama-3.2-1B/resolve/eefd08cd0caead1ea5db6cf62a06ccb69cf8d638/model.safetensors",
+        "sha256": "6af290fa8e218ff34539abc362c7dba867b4c2381334f27f3f69ab85b94454cc",
+        "size": 2770466560
+      }
+    ]
+  },
+  "loopt": {
+    "name": "Thrillcrazyer/TinyLlama_v1.1_LoopUS",
+    "sources": [
+      {
+        "name": "model.safetensors",
+        "url": "https://huggingface.co/Thrillcrazyer/TinyLlama_v1.1_LoopUS/resolve/f7aafe85f45c6276d0968870c68727ffc7e239bd/model.safetensors",
+        "sha256": "39ab10ebaf6d8f6f83c1672879fc3fb32a71f5dd1034e5aa11ac8a1173b4e2a2",
+        "size": 2202259364
+      }
+    ]
+  },
+  "m055": {
+    "name": "Mihara-bot/LoopLM-Llama3Arch-0_5x3_5-Muon",
+    "sources": [
+      {
+        "name": "model.safetensors",
+        "url": "https://huggingface.co/Mihara-bot/LoopLM-Llama3Arch-0_5x3_5-Muon/resolve/31012f18eb0f6694bb30ad0bfd092ddfd7b7e085/model.safetensors",
+        "sha256": "8174095d702f8d073c46de25818ae368e8723fc85284428947248624ee31cfd5",
+        "size": 1401497480
+      }
+    ]
+  },
+  "m161": {
+    "name": "Mihara-bot/LoopLM-Llama3Arch-1_3x6_1-Muon",
+    "sources": [
+      {
+        "name": "model.safetensors",
+        "url": "https://huggingface.co/Mihara-bot/LoopLM-Llama3Arch-1_3x6_1-Muon/resolve/6f596fdcf738d2bd62222b4ce2344ac3c88d18f2/model.safetensors",
+        "sha256": "b9d2787d86212a9097c8d7c6124e6cac36f43343e5f315f149d5668a1bc48fd8",
+        "size": 1094752888
+      }
+    ]
+  },
+  "m290": {
+    "name": "Mihara-bot/LoopLM-Llama3Arch-2_2x9_0-Muon",
+    "sources": [
+      {
+        "name": "model.safetensors",
+        "url": "https://huggingface.co/Mihara-bot/LoopLM-Llama3Arch-2_2x9_0-Muon/resolve/d08853f17f68bbf262070d684818413b9d9c696c/model.safetensors",
+        "sha256": "46c06f02fede3415315206fb1ae2299def8c2a95e1a522104bef1672a9994c5d",
+        "size": 1033403976
+      }
+    ]
+  },
+  "mortho": {
+    "name": "IFM/LoopedLM-P2-huginn-m-orthoinj",
+    "sources": [
+      {
+        "name": "model-00001-of-00001.safetensors",
+        "url": "https://huggingface.co/IFM/LoopedLM-P2-huginn-m-orthoinj/resolve/3751fa1c92861974c137a620da970b59a8554223/model-00001-of-00001.safetensors",
+        "sha256": "cee4fea4152598cb01cc547e5318a361b36d0988bf7c23e6dcd279f2375f0ceb",
+        "size": 1638996168
+      }
+    ]
+  },
+  "mpar": {
+    "name": "IFM/LoopedLM-P2-huginn-m-parcae",
+    "sources": [
+      {
+        "name": "model-00001-of-00001.safetensors",
+        "url": "https://huggingface.co/IFM/LoopedLM-P2-huginn-m-parcae/resolve/0f1305465371a82f2cf175991f4fd95b7cfbb6bd/model-00001-of-00001.safetensors",
+        "sha256": "5391c068b018d6a2406292b4df7af6c3c8718c4d75fdffbe8a3084df0aa0e1b9",
+        "size": 1639002416
+      }
+    ]
+  },
+  "muon": {
+    "name": "Mihara-bot/LoopLM-Llama3Arch-2_3x6_0-Muon",
+    "sources": [
+      {
+        "name": "model.safetensors",
+        "url": "https://huggingface.co/Mihara-bot/LoopLM-Llama3Arch-2_3x6_0-Muon/resolve/18c377c16956aef93580f1070d7b81a3b168ac6f/model.safetensors",
+        "sha256": "5321531b72910ad531b600c98e67d7eea2e70ec6e6bd133bfd5b383c2737b5ec",
+        "size": 1094752920
+      }
+    ]
+  },
+  "ortho": {
+    "name": "IFM/LoopedLM-P2-huginn-s-orthoinj",
+    "sources": [
+      {
+        "name": "model-00001-of-00001.safetensors",
+        "url": "https://huggingface.co/IFM/LoopedLM-P2-huginn-s-orthoinj/resolve/899371586cd9709fada77b22055e6dde1ec39984/model-00001-of-00001.safetensors",
+        "sha256": "80f59cb9edabedbadef23aa5d79571977c7dc4a182204f9d47c3b848e01745e4",
+        "size": 607163568
+      }
+    ]
+  },
+  "ouro26": {
+    "name": "ByteDance/Ouro-2.6B",
+    "sources": [
+      {
+        "name": "model.safetensors",
+        "url": "https://huggingface.co/ByteDance/Ouro-2.6B/resolve/1ed04250da1a9936042725d302e81c8fa2ab5abd/model.safetensors",
+        "sha256": "2fdf9805a3510b7dc82959a2db4872ef767a5bdc55520c6a1b54fc3e463c1bba",
+        "size": 5336011242
+      }
+    ]
+  },
+  "parsmall": {
+    "name": "SandyResearch/parcae-140m",
+    "sources": [
+      {
+        "name": "pytorch_model.bin",
+        "url": "https://huggingface.co/SandyResearch/parcae-140m/resolve/236739ce93ba1afc1b3f172fb4a509f4500d2852/pytorch_model.bin",
+        "sha256": "ed6eb306464dd0d694e9eacd58f7e06ac3e44b43cb7c5c79dbcb1543059c6621",
+        "size": 578361537
+      }
+    ],
+    "converted": {
+      "name": "converted.safetensors",
+      "sha256": "08272806930dc5c2add07f8422bf6a99bd133dee29185ab630be91827868bc7d"
+    }
+  },
+  "ps": {
+    "name": "IFM/LoopedLM-P2-huginn-s-parcae",
+    "sources": [
+      {
+        "name": "model-00001-of-00001.safetensors",
+        "url": "https://huggingface.co/IFM/LoopedLM-P2-huginn-s-parcae/resolve/2b41028321ceabff73c7de4909fc46f9d258dc21/model-00001-of-00001.safetensors",
+        "sha256": "df838101ebc000082fc77b3cc7805bf4152ca08aa9e31714ec490d11e9043f63",
+        "size": 607166744
+      }
+    ]
+  },
+  "recsmol": {
+    "name": "Recursive SmolLM rec4 middle-cycle",
+    "sources": [
+      {
+        "name": "pytorch_model.bin",
+        "size": 385452293,
+        "sha256": "693812368b8fa9c3bc7fa5c09d99b5e6fa17f24a352d4ea9eb2f815b58380380",
+        "url": "https://drive.usercontent.google.com/download?id=127Zg1VIaZY9CxzmQRjc8ZIQ46BBmwI59&export=download&confirm=t"
+      }
+    ]
+  },
+  "small": {
+    "name": "Dhiraj45/laughlm-loop-135m-pilot",
+    "sources": [
+      {
+        "name": "model.safetensors",
+        "url": "https://huggingface.co/Dhiraj45/laughlm-loop-135m-pilot/resolve/06e1d0ba0f35f234682e4ada6a2d11ceb4ead393/final_model/model.safetensors",
+        "sha256": "e7fd0ec22e3fe4e1b0e2672e16ba6fdf491083c2ffa09099666ce6625fc0a2ca",
+        "size": 222078792
+      }
+    ]
+  },
+  "think": {
+    "name": "ByteDance/Ouro-1.4B-Thinking",
+    "sources": [
+      {
+        "name": "model.safetensors",
+        "url": "https://huggingface.co/ByteDance/Ouro-1.4B-Thinking/resolve/3aaa2224253a92ca45cf2e3d427c360e1ef9c93d/model.safetensors",
+        "sha256": "6730581fd366f6d1689728c61637520228385cdfc17c0b24f19aa840b00565fb",
+        "size": 2869336434
+      }
+    ]
+  },
+  "think26": {
+    "name": "ByteDance/Ouro-2.6B-Thinking",
+    "sources": [
+      {
+        "name": "model.safetensors",
+        "url": "https://huggingface.co/ByteDance/Ouro-2.6B-Thinking/resolve/f1edd81e7ac41355db670500ceaf204e0f73af68/model.safetensors",
+        "sha256": "c506a79247dc51fc0400d789365c3d43932f718abce9810f3606ace47d0a3080",
+        "size": 5336011242
+      }
+    ]
+  }
+}

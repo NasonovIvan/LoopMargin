@@ -1,0 +1,494 @@
+{
+  "panels": {
+    "A": [
+      {
+        "id": "comqa:cluster-585",
+        "target": "pitons"
+      },
+      {
+        "id": "comqa:cluster-3203",
+        "target": "thermosphere"
+      },
+      {
+        "id": "comqa:cluster-3303",
+        "target": "the godfather"
+      },
+      {
+        "id": "comqa:cluster-3350",
+        "target": "pyrenees"
+      },
+      {
+        "id": "comqa:cluster-643",
+        "target": "james vi and i"
+      },
+      {
+        "id": "comqa:cluster-1251",
+        "target": "nobel prize in literature"
+      },
+      {
+        "id": "comqa:cluster-298",
+        "target": "vice president of the united states"
+      },
+      {
+        "id": "comqa:cluster-385",
+        "target": "marcus atilius regulus"
+      },
+      {
+        "id": "comqa:cluster-1878",
+        "target": "vetri"
+      },
+      {
+        "id": "comqa:cluster-1591",
+        "target": "james brown"
+      },
+      {
+        "id": "comqa:cluster-312",
+        "target": "dutch language"
+      },
+      {
+        "id": "comqa:cluster-2603",
+        "target": "luke bailey"
+      },
+      {
+        "id": "comqa:cluster-1095",
+        "target": "gulf of mexico"
+      },
+      {
+        "id": "comqa:cluster-2661",
+        "target": "kansas city royals"
+      },
+      {
+        "id": "comqa:cluster-1612",
+        "target": "sporting clube de portugal"
+      },
+      {
+        "id": "comqa:cluster-78",
+        "target": "eleanor of aquitaine"
+      },
+      {
+        "id": "comqa:cluster-2937",
+        "target": "sea level"
+      },
+      {
+        "id": "comqa:cluster-123",
+        "target": "babalu"
+      },
+      {
+        "id": "comqa:cluster-2707",
+        "target": "tigris"
+      },
+      {
+        "id": "comqa:cluster-256",
+        "target": "peter beardsley"
+      },
+      {
+        "id": "comqa:cluster-2261",
+        "target": "dayton, ohio"
+      },
+      {
+        "id": "comqa:cluster-748",
+        "target": "linda cruise wright"
+      },
+      {
+        "id": "comqa:cluster-1189",
+        "target": "the sex and violence family hour"
+      },
+      {
+        "id": "comqa:cluster-471",
+        "target": "snow white and the seven dwarfs"
+      }
+    ],
+    "B": [
+      {
+        "id": "comqa:cluster-1541",
+        "target": "new york"
+      },
+      {
+        "id": "comqa:cluster-1618",
+        "target": "maori people"
+      },
+      {
+        "id": "comqa:cluster-1299",
+        "target": "sean connery"
+      },
+      {
+        "id": "comqa:cluster-1194",
+        "target": "justin miller"
+      },
+      {
+        "id": "comqa:cluster-1894",
+        "target": "gary lineker"
+      },
+      {
+        "id": "comqa:cluster-2558",
+        "target": "the sound of music"
+      },
+      {
+        "id": "comqa:cluster-4034",
+        "target": "united states military academy"
+      },
+      {
+        "id": "comqa:cluster-2319",
+        "target": "the story of tracy beaker"
+      },
+      {
+        "id": "comqa:cluster-2250",
+        "target": "crowborough"
+      },
+      {
+        "id": "comqa:cluster-2218",
+        "target": "tel aviv"
+      },
+      {
+        "id": "comqa:cluster-294",
+        "target": "bob hoskins"
+      },
+      {
+        "id": "comqa:cluster-571",
+        "target": "kathmandu"
+      },
+      {
+        "id": "comqa:cluster-221",
+        "target": "neil armstrong"
+      },
+      {
+        "id": "comqa:cluster-1826",
+        "target": "clinton liberal institute"
+      },
+      {
+        "id": "comqa:cluster-398",
+        "target": "baby it's you"
+      },
+      {
+        "id": "comqa:cluster-3135",
+        "target": "cain and abel"
+      },
+      {
+        "id": "comqa:cluster-2843",
+        "target": "phonograph"
+      },
+      {
+        "id": "comqa:cluster-2673",
+        "target": "eastern orthodox church"
+      },
+      {
+        "id": "comqa:cluster-66",
+        "target": "typhoid fever"
+      },
+      {
+        "id": "comqa:cluster-2322",
+        "target": "clara schumann"
+      },
+      {
+        "id": "comqa:cluster-1588",
+        "target": "herbert hoover"
+      },
+      {
+        "id": "comqa:cluster-600",
+        "target": "johnny thunderbird"
+      },
+      {
+        "id": "comqa:cluster-177",
+        "target": "i kissed a girl"
+      },
+      {
+        "id": "comqa:cluster-1526",
+        "target": "cindy williams"
+      }
+    ],
+    "C": [
+      {
+        "id": "comqa:cluster-255",
+        "target": "blind date"
+      },
+      {
+        "id": "comqa:cluster-1628",
+        "target": "customs officer"
+      },
+      {
+        "id": "comqa:cluster-975",
+        "target": "cfa franc"
+      },
+      {
+        "id": "comqa:cluster-1996",
+        "target": "john heywood"
+      },
+      {
+        "id": "comqa:cluster-3320",
+        "target": "warren hastings"
+      },
+      {
+        "id": "comqa:cluster-2770",
+        "target": "university of fort hare"
+      },
+      {
+        "id": "comqa:cluster-661",
+        "target": "lytrell bundy"
+      },
+      {
+        "id": "comqa:cluster-2682",
+        "target": "intracerebral hemorrhage"
+      },
+      {
+        "id": "comqa:cluster-624",
+        "target": "netware"
+      },
+      {
+        "id": "comqa:cluster-3093",
+        "target": "corinaldo"
+      },
+      {
+        "id": "comqa:cluster-447",
+        "target": "gondal"
+      },
+      {
+        "id": "comqa:cluster-1991",
+        "target": "playtime is over"
+      },
+      {
+        "id": "comqa:cluster-1222",
+        "target": "valencia high school"
+      },
+      {
+        "id": "comqa:cluster-1120",
+        "target": "george stephenson"
+      },
+      {
+        "id": "comqa:cluster-13",
+        "target": "sundiata keita"
+      },
+      {
+        "id": "comqa:cluster-1615",
+        "target": "the spencer davis group"
+      },
+      {
+        "id": "comqa:cluster-388",
+        "target": "money monster"
+      },
+      {
+        "id": "comqa:cluster-449",
+        "target": "bideford"
+      },
+      {
+        "id": "comqa:cluster-680",
+        "target": "welsh language"
+      },
+      {
+        "id": "comqa:cluster-1477",
+        "target": "through the wire"
+      },
+      {
+        "id": "comqa:cluster-1129",
+        "target": "great horned owl"
+      },
+      {
+        "id": "comqa:cluster-216",
+        "target": "edward tiffin"
+      },
+      {
+        "id": "comqa:cluster-353",
+        "target": "genie in a bottle"
+      },
+      {
+        "id": "comqa:cluster-945",
+        "target": "flatwoods, kentucky"
+      }
+    ],
+    "D": [
+      {
+        "id": "comqa:cluster-2635",
+        "target": "pop music"
+      },
+      {
+        "id": "comqa:cluster-486",
+        "target": "harvard university"
+      },
+      {
+        "id": "comqa:cluster-2976",
+        "target": "united states dollar"
+      },
+      {
+        "id": "comqa:cluster-329",
+        "target": "taoist temple"
+      },
+      {
+        "id": "comqa:cluster-688",
+        "target": "things that sometimes happen"
+      },
+      {
+        "id": "comqa:cluster-2075",
+        "target": "thetford grammar school"
+      },
+      {
+        "id": "comqa:cluster-2359",
+        "target": "hiram rhodes revels"
+      },
+      {
+        "id": "comqa:cluster-802",
+        "target": "george iii of the united kingdom"
+      },
+      {
+        "id": "comqa:cluster-882",
+        "target": "french people"
+      },
+      {
+        "id": "comqa:cluster-1013",
+        "target": "phanthog"
+      },
+      {
+        "id": "comqa:cluster-1571",
+        "target": "jennifer stone"
+      },
+      {
+        "id": "comqa:cluster-698",
+        "target": "richard caswell"
+      },
+      {
+        "id": "comqa:cluster-538",
+        "target": "university of rochester"
+      },
+      {
+        "id": "comqa:cluster-618",
+        "target": "marian hubbard bell"
+      },
+      {
+        "id": "comqa:cluster-2116",
+        "target": "john f. kennedy"
+      },
+      {
+        "id": "comqa:cluster-1443",
+        "target": "san juan, puerto rico"
+      },
+      {
+        "id": "comqa:cluster-492",
+        "target": "jude law"
+      },
+      {
+        "id": "comqa:cluster-130",
+        "target": "jura mountains"
+      },
+      {
+        "id": "comqa:cluster-1086",
+        "target": "mediterranean sea"
+      },
+      {
+        "id": "comqa:cluster-117",
+        "target": "mesa community college"
+      },
+      {
+        "id": "comqa:cluster-1614",
+        "target": "hatshepsut"
+      },
+      {
+        "id": "comqa:cluster-1968",
+        "target": "washington college of law"
+      },
+      {
+        "id": "comqa:cluster-763",
+        "target": "south jamaica, queens"
+      },
+      {
+        "id": "comqa:cluster-23",
+        "target": "arundhati bhattacharya"
+      }
+    ],
+    "E": [
+      {
+        "id": "comqa:cluster-1207",
+        "target": "failure to launch"
+      },
+      {
+        "id": "comqa:cluster-2424",
+        "target": "atlantic ocean"
+      },
+      {
+        "id": "comqa:cluster-1051",
+        "target": "got to be there"
+      },
+      {
+        "id": "comqa:cluster-675",
+        "target": "kevin federline"
+      },
+      {
+        "id": "comqa:cluster-2429",
+        "target": "aurelia cotta"
+      },
+      {
+        "id": "comqa:cluster-2628",
+        "target": "leif erikson"
+      },
+      {
+        "id": "comqa:cluster-2238",
+        "target": "alma jean degler"
+      },
+      {
+        "id": "comqa:cluster-193",
+        "target": "willowdell, ohio"
+      },
+      {
+        "id": "comqa:cluster-185",
+        "target": "impressionism"
+      },
+      {
+        "id": "comqa:cluster-132",
+        "target": "bob dole"
+      },
+      {
+        "id": "comqa:cluster-2625",
+        "target": "sense and sensibility"
+      },
+      {
+        "id": "comqa:cluster-258",
+        "target": "the tallow candle"
+      },
+      {
+        "id": "comqa:cluster-3083",
+        "target": "mary poppins"
+      },
+      {
+        "id": "comqa:cluster-2276",
+        "target": "the grapes of wrath"
+      },
+      {
+        "id": "comqa:cluster-2137",
+        "target": "mohinder amarnath"
+      },
+      {
+        "id": "comqa:cluster-1441",
+        "target": "politehnica university of bucharest"
+      },
+      {
+        "id": "comqa:cluster-693",
+        "target": "pretty woman"
+      },
+      {
+        "id": "comqa:cluster-1641",
+        "target": "ernest king"
+      },
+      {
+        "id": "comqa:cluster-1122",
+        "target": "mauna kea"
+      },
+      {
+        "id": "comqa:cluster-2063",
+        "target": "robbie jarvis"
+      },
+      {
+        "id": "comqa:cluster-2459",
+        "target": "ned rocknroll"
+      },
+      {
+        "id": "comqa:cluster-485",
+        "target": "arthur phillip"
+      },
+      {
+        "id": "comqa:cluster-848",
+        "target": "la rosa di bagdad"
+      },
+      {
+        "id": "comqa:cluster-1859",
+        "target": "susanna m. salter"
+      }
+    ]
+  }
+}
