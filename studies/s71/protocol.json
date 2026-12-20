@@ -1,0 +1,55 @@
+{
+  "arms": [
+    "margin3",
+    "baldro",
+    "mean",
+    "simnpo"
+  ],
+  "batch": 8,
+  "epochs": 3,
+  "lr": 0.001,
+  "models": {
+    "ink": {
+      "after": 5,
+      "held": 1,
+      "inside": 3,
+      "scale": 100,
+      "visible": [
+        2,
+        4
+      ]
+    },
+    "mortho": {
+      "after": 7,
+      "held": 3,
+      "inside": 5,
+      "scale": 100,
+      "visible": [
+        4,
+        6
+      ]
+    },
+    "mpar": {
+      "after": 7,
+      "held": 3,
+      "inside": 5,
+      "scale": 100,
+      "visible": [
+        4,
+        6
+      ]
+    }
+  },
+  "rank": 32,
+  "seed": 670271,
+  "splits": [
+    "01",
+    "05",
+    "10"
+  ],
+  "tags": [
+    "mortho",
+    "mpar",
+    "ink"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "loopq": {
+    "config": {},
+    "depths": [
+      1,
+      2,
+      4
+    ],
+    "levels": [
+      2,
+      4
+    ],
+    "tokenizer_hash": "be75606093db2094d7cd20f3c2f385c212750648bd6ea4fb2bf507a6a4c55506"
+  },
+  "exa": {
+    "tokenizer_hash": "523b110391fc95d5c90ee3eaa05d65d21da1ef25b5766254307aceda9eb24a5b"
+  },
+  "rec": {
+    "tokenizer_hash": "8414cab924d8b9b33013f0d221c5862f365ee9be39c5c2bfae8a5a9e970478a6"
+  }
+}

@@ -12,6 +12,9 @@ CORE = Path(__file__).resolve().parent
 manifest = json.loads((CORE.parent / "weights.json").read_bytes())
 
 
+pilot = json.loads((CORE / "pilot_weights.json").read_bytes())
+
+
 def check(path, spec):
     if "size" in spec and path.stat().st_size != spec["size"]:
         raise ValueError(f"Unexpected size for {path}")
@@ -25,7 +28,7 @@ def check(path, spec):
 
 
 def prepare(tag, root, fetch):
-    info = manifest[tag]
+    info = (manifest | pilot)[tag]
     folder = root.resolve() / tag
     folder.mkdir(exist_ok=True, parents=True)
     if "converted" in info:

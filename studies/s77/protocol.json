@@ -1,0 +1,45 @@
+{
+  "arms": [
+    "margin3",
+    "mean",
+    "fixed50",
+    "length",
+    "confidence",
+    "depth",
+    "retain_only"
+  ],
+  "batch": 8,
+  "epochs": 3,
+  "lr": 0.001,
+  "models": {
+    "q4": {
+      "after": 5,
+      "held": 1,
+      "inside": 3,
+      "scale": 100,
+      "visible": [
+        2,
+        4
+      ]
+    },
+    "tin": {
+      "after": 7,
+      "held": 3,
+      "inside": 5,
+      "scale": 70,
+      "visible": [
+        4,
+        6
+      ]
+    }
+  },
+  "rank": 32,
+  "seed": 670271,
+  "splits": [
+    "05"
+  ],
+  "tags": [
+    "tin",
+    "q4"
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "arms": [
+    "margin3",
+    "mean",
+    "fixed25",
+    "fixed375",
+    "fixed50",
+    "fixed75",
+    "depth",
+    "flat",
+    "matched",
+    "shuffle",
+    "retain_only"
+  ],
+  "batch": 8,
+  "epochs": 3,
+  "lr": 0.001,
+  "models": {
+    "llama": {
+      "after": 11,
+      "held": 7,
+      "inside": 9,
+      "scale": 70,
+      "visible": [
+        8,
+        10
+      ]
+    },
+    "m055": {
+      "after": 5,
+      "held": 1,
+      "inside": 3,
+      "scale": 100,
+      "visible": [
+        2,
+        4
+      ]
+    },
+    "mortho": {
+      "after": 7,
+      "held": 3,
+      "inside": 5,
+      "scale": 100,
+      "visible": [
+        4,
+        6
+      ]
+    },
+    "ouro": {
+      "after": 6,
+      "held": 2,
+      "inside": 4,
+      "scale": 85,
+      "visible": [
+        3,
+        5
+      ]
+    },
+    "q4": {
+      "after": 5,
+      "held": 1,
+      "inside": 3,
+      "scale": 100,
+      "visible": [
+        2,
+        4
+      ]
+    },
+    "tin": {
+      "after": 7,
+      "held": 3,
+      "inside": 5,
+      "scale": 70,
+      "visible": [
+        4,
+        6
+      ]
+    }
+  },
+  "rank": 32,
+  "seed": 800317,
+  "splits": [
+    "05"
+  ],
+  "tags": [
+    "m055",
+    "mortho",
+    "ouro",
+    "llama",
+    "tin",
+    "q4"
+  ]
+}

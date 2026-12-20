@@ -1,0 +1,55 @@
+{
+  "arms": [
+    "margin3",
+    "baldro",
+    "mean",
+    "simnpo"
+  ],
+  "batch": 8,
+  "epochs": 3,
+  "lr": 0.001,
+  "models": {
+    "gem": {
+      "after": 7,
+      "held": 3,
+      "inside": 5,
+      "scale": 70,
+      "visible": [
+        4,
+        6
+      ]
+    },
+    "oll": {
+      "after": 7,
+      "held": 3,
+      "inside": 5,
+      "scale": 70,
+      "visible": [
+        4,
+        6
+      ]
+    },
+    "q4": {
+      "after": 5,
+      "held": 1,
+      "inside": 3,
+      "scale": 100,
+      "visible": [
+        2,
+        4
+      ]
+    }
+  },
+  "rank": 32,
+  "seed": 670271,
+  "splits": [
+    "01",
+    "05",
+    "10"
+  ],
+  "tags": [
+    "q4",
+    "oll",
+    "gem"
+  ]
+}

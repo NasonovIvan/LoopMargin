@@ -1,0 +1,149 @@
+{
+  "title": "LoopMargin vs BalDRO, Single Middle Early, ComQA",
+  "tags": [
+    "ink",
+    "olmo",
+    "ouro",
+    "q4",
+    "oll",
+    "former",
+    "tin",
+    "gem",
+    "hs",
+    "huginn",
+    "lat",
+    "llama",
+    "loopt",
+    "m055",
+    "m161",
+    "m290",
+    "mortho",
+    "mpar",
+    "muon",
+    "ortho",
+    "ouro26",
+    "parsmall",
+    "ps",
+    "recsmol",
+    "small",
+    "think",
+    "think26"
+  ],
+  "seeds": [
+    6602081,
+    6603109,
+    6604151
+  ],
+  "panels": [
+    "C",
+    "D",
+    "E"
+  ],
+  "arms": [
+    "lm_single",
+    "lm_middle",
+    "lm_early",
+    "bd_single",
+    "bd_middle",
+    "bd_early"
+  ],
+  "cohorts": {
+    "primary": [
+      "ink",
+      "olmo",
+      "ouro",
+      "q4",
+      "oll",
+      "former",
+      "tin",
+      "gem",
+      "hs",
+      "huginn",
+      "lat",
+      "llama",
+      "loopt",
+      "m055",
+      "m161",
+      "m290",
+      "mortho",
+      "mpar",
+      "muon",
+      "ortho",
+      "ouro26",
+      "parsmall",
+      "ps",
+      "recsmol",
+      "small",
+      "think",
+      "think26"
+    ],
+    "paired22": [
+      "former",
+      "gem",
+      "hs",
+      "huginn",
+      "ink",
+      "lat",
+      "llama",
+      "loopt",
+      "m290",
+      "mortho",
+      "mpar",
+      "oll",
+      "olmo",
+      "ortho",
+      "ouro",
+      "ouro26",
+      "parsmall",
+      "ps",
+      "q4",
+      "think",
+      "think26",
+      "tin"
+    ]
+  },
+  "contrasts": {
+    "lm_early_vs_single": {
+      "lm_early": 1,
+      "lm_single": -1
+    },
+    "lm_early_vs_middle": {
+      "lm_early": 1,
+      "lm_middle": -1
+    },
+    "lm_middle_vs_single": {
+      "lm_middle": 1,
+      "lm_single": -1
+    },
+    "bd_early_vs_single": {
+      "bd_early": 1,
+      "bd_single": -1
+    },
+    "bd_early_vs_middle": {
+      "bd_early": 1,
+      "bd_middle": -1
+    },
+    "bd_middle_vs_single": {
+      "bd_middle": 1,
+      "bd_single": -1
+    },
+    "lm_vs_bd_early": {
+      "lm_early": 1,
+      "bd_early": -1
+    },
+    "lm_vs_bd_middle": {
+      "lm_middle": 1,
+      "bd_middle": -1
+    },
+    "lm_vs_bd_single": {
+      "lm_single": 1,
+      "bd_single": -1
+    },
+    "interaction": {
+      "lm_early": 1,
+      "lm_middle": -1,
+      "bd_early": -1,
+      "bd_middle": 1
+    }
+  }
+}

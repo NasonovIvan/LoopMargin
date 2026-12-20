@@ -5,7 +5,8 @@
       {
         "name": "model-00001-of-00001.safetensors",
         "size": 19526019168,
-        "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini/resolve/main/model-00001-of-00001.safetensors"
+        "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini/resolve/5703cc202c340ac1bfcaa761345d5fd4cfc1d21c/model-00001-of-00001.safetensors",
+        "sha256": "65e60f51aa1284d4fb022584908c315270334d991828bb774af60584523539d1"
       }
     ]
   },

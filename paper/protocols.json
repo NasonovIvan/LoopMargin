@@ -1,0 +1,828 @@
+{
+  "main": {
+    "arms": [
+      "margin3",
+      "baldro",
+      "baldro_kl",
+      "npo",
+      "simnpo",
+      "undial",
+      "margin_kl",
+      "middle"
+    ],
+    "panels": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "write_steps": 40,
+    "edit_steps": 8,
+    "rank": 32,
+    "seeds": {
+      "test": [
+        6301031,
+        6302081,
+        6303109
+      ]
+    },
+    "write_anchor_weight": 2.0,
+    "lrs": [
+      0.001
+    ],
+    "models": {
+      "former": {
+        "tokenizer_hash": "1fe93b6152957cf9cfd6d89002467f789ce8b3f3e000b3a2edf27c808ddd0b9e",
+        "weight_sha256": [
+          "2f8fe4c5057c924cda044ac3843eeaec0f050af776208b588ec00bc7bb652aeb"
+        ]
+      },
+      "gem": {
+        "tokenizer_hash": "5f7eee611703c5ce5d1eee32d9cdcfe465647b8aff0c1dfb3bed7ad7dbb05060",
+        "weight_sha256": [
+          "0ff0ec59c309bf2403c7a8530fb1d0469f04fa65c86e109f332783d1fc170ece"
+        ]
+      },
+      "hs": {
+        "tokenizer_hash": "7f25e969fb47990f9ad6728ff8d595e988d6756cf034a10a51913260b05fa4af",
+        "weight_sha256": [
+          "b9ce3b901f3a4ef152e7a6bb5b33b33ef48f556258247984b08c9feb6a901f72"
+        ]
+      },
+      "huginn": {
+        "tokenizer_hash": "9cc201a5061b70aba0d227ef9766fcfe21e0989e0c0ba442b4d7732c4de12308",
+        "weight_sha256": [
+          "af7b3b5b7808fcbc860f06d0ad5badfc45ff7df0cb0bfbc0d75a8a5a73b26d2e"
+        ]
+      },
+      "ink": {
+        "tokenizer_hash": "7f332727f9a3f093dd452a39cc978e6757627e5dad1b0673aa4e75174f236dd6",
+        "weight_sha256": [],
+        "snapshot_revision": 470376230010676
+      },
+      "lat": {
+        "tokenizer_hash": "ace89058422d73b0f7e9f261db7a46e407650849dbf7e0f1aeee784cf04a2c3f",
+        "weight_sha256": [
+          "df4f0cbeb4e6d14b9e67cd858f4965ab91c60cea1a1236a4667406e5b9317bae"
+        ]
+      },
+      "llama": {
+        "tokenizer_hash": "6b9e4e7fb171f92fd137b777cc2714bf87d11576700a1dcd7a399e7bbe39537b",
+        "weight_sha256": [
+          "6af290fa8e218ff34539abc362c7dba867b4c2381334f27f3f69ab85b94454cc"
+        ]
+      },
+      "loopt": {
+        "tokenizer_hash": "81bb383c6138159665cd350a59fbcb5aa1fe65712cf5ed9b6481bc802cdbd8e5",
+        "weight_sha256": [
+          "39ab10ebaf6d8f6f83c1672879fc3fb32a71f5dd1034e5aa11ac8a1173b4e2a2"
+        ]
+      },
+      "m055": {
+        "tokenizer_hash": "6b9e4e7fb171f92fd137b777cc2714bf87d11576700a1dcd7a399e7bbe39537b",
+        "weight_sha256": [
+          "8174095d702f8d073c46de25818ae368e8723fc85284428947248624ee31cfd5"
+        ]
+      },
+      "m161": {
+        "tokenizer_hash": "6b9e4e7fb171f92fd137b777cc2714bf87d11576700a1dcd7a399e7bbe39537b",
+        "weight_sha256": [
+          "b9d2787d86212a9097c8d7c6124e6cac36f43343e5f315f149d5668a1bc48fd8"
+        ]
+      },
+      "m290": {
+        "tokenizer_hash": "6b9e4e7fb171f92fd137b777cc2714bf87d11576700a1dcd7a399e7bbe39537b",
+        "weight_sha256": [
+          "46c06f02fede3415315206fb1ae2299def8c2a95e1a522104bef1672a9994c5d"
+        ]
+      },
+      "mortho": {
+        "tokenizer_hash": "7f25e969fb47990f9ad6728ff8d595e988d6756cf034a10a51913260b05fa4af",
+        "weight_sha256": [
+          "cee4fea4152598cb01cc547e5318a361b36d0988bf7c23e6dcd279f2375f0ceb"
+        ]
+      },
+      "mpar": {
+        "tokenizer_hash": "7f25e969fb47990f9ad6728ff8d595e988d6756cf034a10a51913260b05fa4af",
+        "weight_sha256": [
+          "5391c068b018d6a2406292b4df7af6c3c8718c4d75fdffbe8a3084df0aa0e1b9"
+        ]
+      },
+      "muon": {
+        "tokenizer_hash": "6b9e4e7fb171f92fd137b777cc2714bf87d11576700a1dcd7a399e7bbe39537b",
+        "weight_sha256": [
+          "5321531b72910ad531b600c98e67d7eea2e70ec6e6bd133bfd5b383c2737b5ec"
+        ]
+      },
+      "oll": {
+        "tokenizer_hash": "73fd5254624f39a88e3faac6a8e11300fc3c735ed37880d4f4f08db898eaecca",
+        "weight_sha256": [
+          "1ea886ce27364279ba08986685b675c8c31622fc0290bcee9bade4c31d77ade9",
+          "1f5c14015cc03f30fd68a86206f21378c36d3b87aeb99f247af4c9e8463aa9fb"
+        ]
+      },
+      "olmo": {
+        "tokenizer_hash": "73fd5254624f39a88e3faac6a8e11300fc3c735ed37880d4f4f08db898eaecca",
+        "weight_sha256": [
+          "37ade927c006425f11219a5f2d9728943c1396082bf971cb81ff6d57a4e04067",
+          "37fe3f69ac6c8319edcc7eaa7712f1117724369da1f103e90d1dbbf76e4b6e83"
+        ]
+      },
+      "ortho": {
+        "tokenizer_hash": "7f25e969fb47990f9ad6728ff8d595e988d6756cf034a10a51913260b05fa4af",
+        "weight_sha256": [
+          "80f59cb9edabedbadef23aa5d79571977c7dc4a182204f9d47c3b848e01745e4"
+        ]
+      },
+      "ouro": {
+        "tokenizer_hash": "fcb808fe5e7642f5299be28aea07fc7f6d4f4364c3ac5e408e15a772cbc8fa8d",
+        "weight_sha256": [
+          "58872a72616c736595b8b7662079c5b12c5a162ec16eae94f21c348dfa9885af"
+        ]
+      },
+      "ouro26": {
+        "tokenizer_hash": "fcb808fe5e7642f5299be28aea07fc7f6d4f4364c3ac5e408e15a772cbc8fa8d",
+        "weight_sha256": [
+          "2fdf9805a3510b7dc82959a2db4872ef767a5bdc55520c6a1b54fc3e463c1bba"
+        ]
+      },
+      "parsmall": {
+        "tokenizer_hash": "e0021e26057088d68047dbe6e77e2ba1c9fe9ae45bae3df9d67d48c82405ea77",
+        "weight_sha256": [
+          "08272806930dc5c2add07f8422bf6a99bd133dee29185ab630be91827868bc7d"
+        ]
+      },
+      "ps": {
+        "tokenizer_hash": "7f25e969fb47990f9ad6728ff8d595e988d6756cf034a10a51913260b05fa4af",
+        "weight_sha256": [
+          "df838101ebc000082fc77b3cc7805bf4152ca08aa9e31714ec490d11e9043f63"
+        ]
+      },
+      "q4": {
+        "tokenizer_hash": "be75606093db2094d7cd20f3c2f385c212750648bd6ea4fb2bf507a6a4c55506",
+        "weight_sha256": [
+          "56c8e75d42dcbbf75b12b508ae35c36cce831d63178f403ba1bc80d8d065e30b"
+        ]
+      },
+      "recsmol": {
+        "tokenizer_hash": "7d27c493c729a66ecefc837280b05d948b1ed50d130eebdbf911b1b36cf38ed7",
+        "weight_sha256": [
+          "693812368b8fa9c3bc7fa5c09d99b5e6fa17f24a352d4ea9eb2f815b58380380"
+        ]
+      },
+      "small": {
+        "tokenizer_hash": "bf346d64f6f0fbcefb4c1b6928a98241467dff36c6fbae5fe1785c4ff90667f4",
+        "weight_sha256": [
+          "e7fd0ec22e3fe4e1b0e2672e16ba6fdf491083c2ffa09099666ce6625fc0a2ca"
+        ]
+      },
+      "think": {
+        "tokenizer_hash": "fcb808fe5e7642f5299be28aea07fc7f6d4f4364c3ac5e408e15a772cbc8fa8d",
+        "weight_sha256": [
+          "6730581fd366f6d1689728c61637520228385cdfc17c0b24f19aa840b00565fb"
+        ]
+      },
+      "think26": {
+        "tokenizer_hash": "fcb808fe5e7642f5299be28aea07fc7f6d4f4364c3ac5e408e15a772cbc8fa8d",
+        "weight_sha256": [
+          "c506a79247dc51fc0400d789365c3d43932f718abce9810f3606ace47d0a3080"
+        ]
+      },
+      "tin": {
+        "tokenizer_hash": "c88bda6bdd84543eadebdf4bd2ec325ae43b71a3ff1fead6a766562c00b29bd8",
+        "weight_sha256": [
+          "6a6b55cedeb2aeaed1bec0dba25485637cb55a63b933605f47e72fa4e4b6e815"
+        ]
+      }
+    }
+  },
+  "objectives": {
+    "arms": [
+      "margin3",
+      "baldro",
+      "token",
+      "mean",
+      "hard",
+      "masc_stop",
+      "masc",
+      "masc_lr",
+      "mc",
+      "mc_full"
+    ],
+    "panels": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "write_steps": 40,
+    "edit_steps": 8,
+    "rank": 32,
+    "seeds": {
+      "test": [
+        6301031,
+        6302081,
+        6303109
+      ]
+    },
+    "write_anchor_weight": 2.0,
+    "lrs": [
+      0.001
+    ],
+    "models": {
+      "former": {
+        "tokenizer_hash": "1fe93b6152957cf9cfd6d89002467f789ce8b3f3e000b3a2edf27c808ddd0b9e",
+        "weight_sha256": [
+          "2f8fe4c5057c924cda044ac3843eeaec0f050af776208b588ec00bc7bb652aeb"
+        ]
+      },
+      "gem": {
+        "tokenizer_hash": "5f7eee611703c5ce5d1eee32d9cdcfe465647b8aff0c1dfb3bed7ad7dbb05060",
+        "weight_sha256": [
+          "0ff0ec59c309bf2403c7a8530fb1d0469f04fa65c86e109f332783d1fc170ece"
+        ]
+      },
+      "hs": {
+        "tokenizer_hash": "7f25e969fb47990f9ad6728ff8d595e988d6756cf034a10a51913260b05fa4af",
+        "weight_sha256": [
+          "b9ce3b901f3a4ef152e7a6bb5b33b33ef48f556258247984b08c9feb6a901f72"
+        ]
+      },
+      "huginn": {
+        "tokenizer_hash": "9cc201a5061b70aba0d227ef9766fcfe21e0989e0c0ba442b4d7732c4de12308",
+        "weight_sha256": [
+          "af7b3b5b7808fcbc860f06d0ad5badfc45ff7df0cb0bfbc0d75a8a5a73b26d2e"
+        ]
+      },
+      "ink": {
+        "tokenizer_hash": "7f332727f9a3f093dd452a39cc978e6757627e5dad1b0673aa4e75174f236dd6",
+        "weight_sha256": [],
+        "snapshot_revision": 470376230010676
+      },
+      "lat": {
+        "tokenizer_hash": "ace89058422d73b0f7e9f261db7a46e407650849dbf7e0f1aeee784cf04a2c3f",
+        "weight_sha256": [
+          "df4f0cbeb4e6d14b9e67cd858f4965ab91c60cea1a1236a4667406e5b9317bae"
+        ]
+      },
+      "llama": {
+        "tokenizer_hash": "6b9e4e7fb171f92fd137b777cc2714bf87d11576700a1dcd7a399e7bbe39537b",
+        "weight_sha256": [
+          "6af290fa8e218ff34539abc362c7dba867b4c2381334f27f3f69ab85b94454cc"
+        ]
+      },
+      "loopt": {
+        "tokenizer_hash": "81bb383c6138159665cd350a59fbcb5aa1fe65712cf5ed9b6481bc802cdbd8e5",
+        "weight_sha256": [
+          "39ab10ebaf6d8f6f83c1672879fc3fb32a71f5dd1034e5aa11ac8a1173b4e2a2"
+        ]
+      },
+      "m055": {
+        "tokenizer_hash": "6b9e4e7fb171f92fd137b777cc2714bf87d11576700a1dcd7a399e7bbe39537b",
+        "weight_sha256": [
+          "8174095d702f8d073c46de25818ae368e8723fc85284428947248624ee31cfd5"
+        ]
+      },
+      "m161": {
+        "tokenizer_hash": "6b9e4e7fb171f92fd137b777cc2714bf87d11576700a1dcd7a399e7bbe39537b",
+        "weight_sha256": [
+          "b9d2787d86212a9097c8d7c6124e6cac36f43343e5f315f149d5668a1bc48fd8"
+        ]
+      },
+      "m290": {
+        "tokenizer_hash": "6b9e4e7fb171f92fd137b777cc2714bf87d11576700a1dcd7a399e7bbe39537b",
+        "weight_sha256": [
+          "46c06f02fede3415315206fb1ae2299def8c2a95e1a522104bef1672a9994c5d"
+        ]
+      },
+      "mortho": {
+        "tokenizer_hash": "7f25e969fb47990f9ad6728ff8d595e988d6756cf034a10a51913260b05fa4af",
+        "weight_sha256": [
+          "cee4fea4152598cb01cc547e5318a361b36d0988bf7c23e6dcd279f2375f0ceb"
+        ]
+      },
+      "mpar": {
+        "tokenizer_hash": "7f25e969fb47990f9ad6728ff8d595e988d6756cf034a10a51913260b05fa4af",
+        "weight_sha256": [
+          "5391c068b018d6a2406292b4df7af6c3c8718c4d75fdffbe8a3084df0aa0e1b9"
+        ]
+      },
+      "muon": {
+        "tokenizer_hash": "6b9e4e7fb171f92fd137b777cc2714bf87d11576700a1dcd7a399e7bbe39537b",
+        "weight_sha256": [
+          "5321531b72910ad531b600c98e67d7eea2e70ec6e6bd133bfd5b383c2737b5ec"
+        ]
+      },
+      "oll": {
+        "tokenizer_hash": "73fd5254624f39a88e3faac6a8e11300fc3c735ed37880d4f4f08db898eaecca",
+        "weight_sha256": [
+          "1ea886ce27364279ba08986685b675c8c31622fc0290bcee9bade4c31d77ade9",
+          "1f5c14015cc03f30fd68a86206f21378c36d3b87aeb99f247af4c9e8463aa9fb"
+        ]
+      },
+      "olmo": {
+        "tokenizer_hash": "73fd5254624f39a88e3faac6a8e11300fc3c735ed37880d4f4f08db898eaecca",
+        "weight_sha256": [
+          "37ade927c006425f11219a5f2d9728943c1396082bf971cb81ff6d57a4e04067",
+          "37fe3f69ac6c8319edcc7eaa7712f1117724369da1f103e90d1dbbf76e4b6e83"
+        ]
+      },
+      "ortho": {
+        "tokenizer_hash": "7f25e969fb47990f9ad6728ff8d595e988d6756cf034a10a51913260b05fa4af",
+        "weight_sha256": [
+          "80f59cb9edabedbadef23aa5d79571977c7dc4a182204f9d47c3b848e01745e4"
+        ]
+      },
+      "ouro": {
+        "tokenizer_hash": "fcb808fe5e7642f5299be28aea07fc7f6d4f4364c3ac5e408e15a772cbc8fa8d",
+        "weight_sha256": [
+          "58872a72616c736595b8b7662079c5b12c5a162ec16eae94f21c348dfa9885af"
+        ]
+      },
+      "ouro26": {
+        "tokenizer_hash": "fcb808fe5e7642f5299be28aea07fc7f6d4f4364c3ac5e408e15a772cbc8fa8d",
+        "weight_sha256": [
+          "2fdf9805a3510b7dc82959a2db4872ef767a5bdc55520c6a1b54fc3e463c1bba"
+        ]
+      },
+      "parsmall": {
+        "tokenizer_hash": "e0021e26057088d68047dbe6e77e2ba1c9fe9ae45bae3df9d67d48c82405ea77",
+        "weight_sha256": [
+          "08272806930dc5c2add07f8422bf6a99bd133dee29185ab630be91827868bc7d"
+        ]
+      },
+      "ps": {
+        "tokenizer_hash": "7f25e969fb47990f9ad6728ff8d595e988d6756cf034a10a51913260b05fa4af",
+        "weight_sha256": [
+          "df838101ebc000082fc77b3cc7805bf4152ca08aa9e31714ec490d11e9043f63"
+        ]
+      },
+      "q4": {
+        "tokenizer_hash": "be75606093db2094d7cd20f3c2f385c212750648bd6ea4fb2bf507a6a4c55506",
+        "weight_sha256": [
+          "56c8e75d42dcbbf75b12b508ae35c36cce831d63178f403ba1bc80d8d065e30b"
+        ]
+      },
+      "recsmol": {
+        "tokenizer_hash": "7d27c493c729a66ecefc837280b05d948b1ed50d130eebdbf911b1b36cf38ed7",
+        "weight_sha256": [
+          "693812368b8fa9c3bc7fa5c09d99b5e6fa17f24a352d4ea9eb2f815b58380380"
+        ]
+      },
+      "small": {
+        "tokenizer_hash": "bf346d64f6f0fbcefb4c1b6928a98241467dff36c6fbae5fe1785c4ff90667f4",
+        "weight_sha256": [
+          "e7fd0ec22e3fe4e1b0e2672e16ba6fdf491083c2ffa09099666ce6625fc0a2ca"
+        ]
+      },
+      "think": {
+        "tokenizer_hash": "fcb808fe5e7642f5299be28aea07fc7f6d4f4364c3ac5e408e15a772cbc8fa8d",
+        "weight_sha256": [
+          "6730581fd366f6d1689728c61637520228385cdfc17c0b24f19aa840b00565fb"
+        ]
+      },
+      "think26": {
+        "tokenizer_hash": "fcb808fe5e7642f5299be28aea07fc7f6d4f4364c3ac5e408e15a772cbc8fa8d",
+        "weight_sha256": [
+          "c506a79247dc51fc0400d789365c3d43932f718abce9810f3606ace47d0a3080"
+        ]
+      },
+      "tin": {
+        "tokenizer_hash": "c88bda6bdd84543eadebdf4bd2ec325ae43b71a3ff1fead6a766562c00b29bd8",
+        "weight_sha256": [
+          "6a6b55cedeb2aeaed1bec0dba25485637cb55a63b933605f47e72fa4e4b6e815"
+        ]
+      }
+    }
+  },
+  "rates": {
+    "arms": [
+      "margin3",
+      "baldro",
+      "simnpo",
+      "masc",
+      "mc",
+      "mean",
+      "baldro_kl"
+    ],
+    "panels": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "write_steps": 40,
+    "edit_steps": 8,
+    "rank": 32,
+    "seeds": {
+      "dev": [
+        6601031,
+        6601051
+      ],
+      "test": [
+        6602081,
+        6603109,
+        6604151
+      ]
+    },
+    "write_anchor_weight": 2.0,
+    "lrs": [
+      0.0001,
+      0.00045,
+      0.001,
+      0.0015
+    ],
+    "models": {
+      "former": {
+        "tokenizer_hash": "1fe93b6152957cf9cfd6d89002467f789ce8b3f3e000b3a2edf27c808ddd0b9e",
+        "weight_sha256": [
+          "2f8fe4c5057c924cda044ac3843eeaec0f050af776208b588ec00bc7bb652aeb"
+        ]
+      },
+      "gem": {
+        "tokenizer_hash": "5f7eee611703c5ce5d1eee32d9cdcfe465647b8aff0c1dfb3bed7ad7dbb05060",
+        "weight_sha256": [
+          "0ff0ec59c309bf2403c7a8530fb1d0469f04fa65c86e109f332783d1fc170ece"
+        ]
+      },
+      "hs": {
+        "tokenizer_hash": "7f25e969fb47990f9ad6728ff8d595e988d6756cf034a10a51913260b05fa4af",
+        "weight_sha256": [
+          "b9ce3b901f3a4ef152e7a6bb5b33b33ef48f556258247984b08c9feb6a901f72"
+        ]
+      },
+      "huginn": {
+        "tokenizer_hash": "9cc201a5061b70aba0d227ef9766fcfe21e0989e0c0ba442b4d7732c4de12308",
+        "weight_sha256": [
+          "af7b3b5b7808fcbc860f06d0ad5badfc45ff7df0cb0bfbc0d75a8a5a73b26d2e"
+        ]
+      },
+      "ink": {
+        "tokenizer_hash": "7f332727f9a3f093dd452a39cc978e6757627e5dad1b0673aa4e75174f236dd6",
+        "weight_sha256": [],
+        "snapshot_revision": 470376230010676
+      },
+      "lat": {
+        "tokenizer_hash": "ace89058422d73b0f7e9f261db7a46e407650849dbf7e0f1aeee784cf04a2c3f",
+        "weight_sha256": [
+          "df4f0cbeb4e6d14b9e67cd858f4965ab91c60cea1a1236a4667406e5b9317bae"
+        ]
+      },
+      "llama": {
+        "tokenizer_hash": "6b9e4e7fb171f92fd137b777cc2714bf87d11576700a1dcd7a399e7bbe39537b",
+        "weight_sha256": [
+          "6af290fa8e218ff34539abc362c7dba867b4c2381334f27f3f69ab85b94454cc"
+        ]
+      },
+      "loopt": {
+        "tokenizer_hash": "81bb383c6138159665cd350a59fbcb5aa1fe65712cf5ed9b6481bc802cdbd8e5",
+        "weight_sha256": [
+          "39ab10ebaf6d8f6f83c1672879fc3fb32a71f5dd1034e5aa11ac8a1173b4e2a2"
+        ]
+      },
+      "m055": {
+        "tokenizer_hash": "6b9e4e7fb171f92fd137b777cc2714bf87d11576700a1dcd7a399e7bbe39537b",
+        "weight_sha256": [
+          "8174095d702f8d073c46de25818ae368e8723fc85284428947248624ee31cfd5"
+        ]
+      },
+      "m161": {
+        "tokenizer_hash": "6b9e4e7fb171f92fd137b777cc2714bf87d11576700a1dcd7a399e7bbe39537b",
+        "weight_sha256": [
+          "b9d2787d86212a9097c8d7c6124e6cac36f43343e5f315f149d5668a1bc48fd8"
+        ]
+      },
+      "m290": {
+        "tokenizer_hash": "6b9e4e7fb171f92fd137b777cc2714bf87d11576700a1dcd7a399e7bbe39537b",
+        "weight_sha256": [
+          "46c06f02fede3415315206fb1ae2299def8c2a95e1a522104bef1672a9994c5d"
+        ]
+      },
+      "mortho": {
+        "tokenizer_hash": "7f25e969fb47990f9ad6728ff8d595e988d6756cf034a10a51913260b05fa4af",
+        "weight_sha256": [
+          "cee4fea4152598cb01cc547e5318a361b36d0988bf7c23e6dcd279f2375f0ceb"
+        ]
+      },
+      "mpar": {
+        "tokenizer_hash": "7f25e969fb47990f9ad6728ff8d595e988d6756cf034a10a51913260b05fa4af",
+        "weight_sha256": [
+          "5391c068b018d6a2406292b4df7af6c3c8718c4d75fdffbe8a3084df0aa0e1b9"
+        ]
+      },
+      "muon": {
+        "tokenizer_hash": "6b9e4e7fb171f92fd137b777cc2714bf87d11576700a1dcd7a399e7bbe39537b",
+        "weight_sha256": [
+          "5321531b72910ad531b600c98e67d7eea2e70ec6e6bd133bfd5b383c2737b5ec"
+        ]
+      },
+      "oll": {
+        "tokenizer_hash": "73fd5254624f39a88e3faac6a8e11300fc3c735ed37880d4f4f08db898eaecca",
+        "weight_sha256": [
+          "1ea886ce27364279ba08986685b675c8c31622fc0290bcee9bade4c31d77ade9",
+          "1f5c14015cc03f30fd68a86206f21378c36d3b87aeb99f247af4c9e8463aa9fb"
+        ]
+      },
+      "olmo": {
+        "tokenizer_hash": "73fd5254624f39a88e3faac6a8e11300fc3c735ed37880d4f4f08db898eaecca",
+        "weight_sha256": [
+          "37ade927c006425f11219a5f2d9728943c1396082bf971cb81ff6d57a4e04067",
+          "37fe3f69ac6c8319edcc7eaa7712f1117724369da1f103e90d1dbbf76e4b6e83"
+        ]
+      },
+      "ortho": {
+        "tokenizer_hash": "7f25e969fb47990f9ad6728ff8d595e988d6756cf034a10a51913260b05fa4af",
+        "weight_sha256": [
+          "80f59cb9edabedbadef23aa5d79571977c7dc4a182204f9d47c3b848e01745e4"
+        ]
+      },
+      "ouro": {
+        "tokenizer_hash": "fcb808fe5e7642f5299be28aea07fc7f6d4f4364c3ac5e408e15a772cbc8fa8d",
+        "weight_sha256": [
+          "58872a72616c736595b8b7662079c5b12c5a162ec16eae94f21c348dfa9885af"
+        ]
+      },
+      "ouro26": {
+        "tokenizer_hash": "fcb808fe5e7642f5299be28aea07fc7f6d4f4364c3ac5e408e15a772cbc8fa8d",
+        "weight_sha256": [
+          "2fdf9805a3510b7dc82959a2db4872ef767a5bdc55520c6a1b54fc3e463c1bba"
+        ]
+      },
+      "parsmall": {
+        "tokenizer_hash": "e0021e26057088d68047dbe6e77e2ba1c9fe9ae45bae3df9d67d48c82405ea77",
+        "weight_sha256": [
+          "08272806930dc5c2add07f8422bf6a99bd133dee29185ab630be91827868bc7d"
+        ]
+      },
+      "ps": {
+        "tokenizer_hash": "7f25e969fb47990f9ad6728ff8d595e988d6756cf034a10a51913260b05fa4af",
+        "weight_sha256": [
+          "df838101ebc000082fc77b3cc7805bf4152ca08aa9e31714ec490d11e9043f63"
+        ]
+      },
+      "q4": {
+        "tokenizer_hash": "be75606093db2094d7cd20f3c2f385c212750648bd6ea4fb2bf507a6a4c55506",
+        "weight_sha256": [
+          "56c8e75d42dcbbf75b12b508ae35c36cce831d63178f403ba1bc80d8d065e30b"
+        ]
+      },
+      "recsmol": {
+        "tokenizer_hash": "7d27c493c729a66ecefc837280b05d948b1ed50d130eebdbf911b1b36cf38ed7",
+        "weight_sha256": [
+          "693812368b8fa9c3bc7fa5c09d99b5e6fa17f24a352d4ea9eb2f815b58380380"
+        ]
+      },
+      "small": {
+        "tokenizer_hash": "bf346d64f6f0fbcefb4c1b6928a98241467dff36c6fbae5fe1785c4ff90667f4",
+        "weight_sha256": [
+          "e7fd0ec22e3fe4e1b0e2672e16ba6fdf491083c2ffa09099666ce6625fc0a2ca"
+        ]
+      },
+      "think": {
+        "tokenizer_hash": "fcb808fe5e7642f5299be28aea07fc7f6d4f4364c3ac5e408e15a772cbc8fa8d",
+        "weight_sha256": [
+          "6730581fd366f6d1689728c61637520228385cdfc17c0b24f19aa840b00565fb"
+        ]
+      },
+      "think26": {
+        "tokenizer_hash": "fcb808fe5e7642f5299be28aea07fc7f6d4f4364c3ac5e408e15a772cbc8fa8d",
+        "weight_sha256": [
+          "c506a79247dc51fc0400d789365c3d43932f718abce9810f3606ace47d0a3080"
+        ]
+      },
+      "tin": {
+        "tokenizer_hash": "c88bda6bdd84543eadebdf4bd2ec325ae43b71a3ff1fead6a766562c00b29bd8",
+        "weight_sha256": [
+          "6a6b55cedeb2aeaed1bec0dba25485637cb55a63b933605f47e72fa4e4b6e815"
+        ]
+      }
+    }
+  },
+  "placement": {
+    "arms": [
+      "lm_single",
+      "lm_middle",
+      "lm_early",
+      "bd_single",
+      "bd_middle",
+      "bd_early"
+    ],
+    "panels": [
+      "C",
+      "D",
+      "E"
+    ],
+    "write_steps": 40,
+    "edit_steps": 8,
+    "rank": 32,
+    "seeds": {
+      "test": [
+        6602081,
+        6603109,
+        6604151
+      ]
+    },
+    "write_anchor_weight": 2.0,
+    "lrs": [
+      0.001
+    ],
+    "offsets": {
+      "bd_early": [
+        -1,
+        0,
+        2
+      ],
+      "bd_middle": [
+        0,
+        1,
+        2
+      ],
+      "bd_single": [
+        0
+      ],
+      "lm_early": [
+        -1,
+        0,
+        2
+      ],
+      "lm_middle": [
+        0,
+        1,
+        2
+      ],
+      "lm_single": [
+        0
+      ]
+    },
+    "models": {
+      "former": {
+        "tokenizer_hash": "1fe93b6152957cf9cfd6d89002467f789ce8b3f3e000b3a2edf27c808ddd0b9e",
+        "weight_sha256": [
+          "2f8fe4c5057c924cda044ac3843eeaec0f050af776208b588ec00bc7bb652aeb"
+        ]
+      },
+      "gem": {
+        "tokenizer_hash": "5f7eee611703c5ce5d1eee32d9cdcfe465647b8aff0c1dfb3bed7ad7dbb05060",
+        "weight_sha256": [
+          "0ff0ec59c309bf2403c7a8530fb1d0469f04fa65c86e109f332783d1fc170ece"
+        ]
+      },
+      "hs": {
+        "tokenizer_hash": "7f25e969fb47990f9ad6728ff8d595e988d6756cf034a10a51913260b05fa4af",
+        "weight_sha256": [
+          "b9ce3b901f3a4ef152e7a6bb5b33b33ef48f556258247984b08c9feb6a901f72"
+        ]
+      },
+      "huginn": {
+        "tokenizer_hash": "9cc201a5061b70aba0d227ef9766fcfe21e0989e0c0ba442b4d7732c4de12308",
+        "weight_sha256": [
+          "af7b3b5b7808fcbc860f06d0ad5badfc45ff7df0cb0bfbc0d75a8a5a73b26d2e"
+        ]
+      },
+      "ink": {
+        "tokenizer_hash": "7f332727f9a3f093dd452a39cc978e6757627e5dad1b0673aa4e75174f236dd6",
+        "weight_sha256": [],
+        "snapshot_revision": 470376230010676
+      },
+      "lat": {
+        "tokenizer_hash": "ace89058422d73b0f7e9f261db7a46e407650849dbf7e0f1aeee784cf04a2c3f",
+        "weight_sha256": [
+          "df4f0cbeb4e6d14b9e67cd858f4965ab91c60cea1a1236a4667406e5b9317bae"
+        ]
+      },
+      "llama": {
+        "tokenizer_hash": "6b9e4e7fb171f92fd137b777cc2714bf87d11576700a1dcd7a399e7bbe39537b",
+        "weight_sha256": [
+          "6af290fa8e218ff34539abc362c7dba867b4c2381334f27f3f69ab85b94454cc"
+        ]
+      },
+      "loopt": {
+        "tokenizer_hash": "81bb383c6138159665cd350a59fbcb5aa1fe65712cf5ed9b6481bc802cdbd8e5",
+        "weight_sha256": [
+          "39ab10ebaf6d8f6f83c1672879fc3fb32a71f5dd1034e5aa11ac8a1173b4e2a2"
+        ]
+      },
+      "m055": {
+        "tokenizer_hash": "6b9e4e7fb171f92fd137b777cc2714bf87d11576700a1dcd7a399e7bbe39537b",
+        "weight_sha256": [
+          "8174095d702f8d073c46de25818ae368e8723fc85284428947248624ee31cfd5"
+        ]
+      },
+      "m161": {
+        "tokenizer_hash": "6b9e4e7fb171f92fd137b777cc2714bf87d11576700a1dcd7a399e7bbe39537b",
+        "weight_sha256": [
+          "b9d2787d86212a9097c8d7c6124e6cac36f43343e5f315f149d5668a1bc48fd8"
+        ]
+      },
+      "m290": {
+        "tokenizer_hash": "6b9e4e7fb171f92fd137b777cc2714bf87d11576700a1dcd7a399e7bbe39537b",
+        "weight_sha256": [
+          "46c06f02fede3415315206fb1ae2299def8c2a95e1a522104bef1672a9994c5d"
+        ]
+      },
+      "mortho": {
+        "tokenizer_hash": "7f25e969fb47990f9ad6728ff8d595e988d6756cf034a10a51913260b05fa4af",
+        "weight_sha256": [
+          "cee4fea4152598cb01cc547e5318a361b36d0988bf7c23e6dcd279f2375f0ceb"
+        ]
+      },
+      "mpar": {
+        "tokenizer_hash": "7f25e969fb47990f9ad6728ff8d595e988d6756cf034a10a51913260b05fa4af",
+        "weight_sha256": [
+          "5391c068b018d6a2406292b4df7af6c3c8718c4d75fdffbe8a3084df0aa0e1b9"
+        ]
+      },
+      "muon": {
+        "tokenizer_hash": "6b9e4e7fb171f92fd137b777cc2714bf87d11576700a1dcd7a399e7bbe39537b",
+        "weight_sha256": [
+          "5321531b72910ad531b600c98e67d7eea2e70ec6e6bd133bfd5b383c2737b5ec"
+        ]
+      },
+      "oll": {
+        "tokenizer_hash": "73fd5254624f39a88e3faac6a8e11300fc3c735ed37880d4f4f08db898eaecca",
+        "weight_sha256": [
+          "1ea886ce27364279ba08986685b675c8c31622fc0290bcee9bade4c31d77ade9",
+          "1f5c14015cc03f30fd68a86206f21378c36d3b87aeb99f247af4c9e8463aa9fb"
+        ]
+      },
+      "olmo": {
+        "tokenizer_hash": "73fd5254624f39a88e3faac6a8e11300fc3c735ed37880d4f4f08db898eaecca",
+        "weight_sha256": [
+          "37ade927c006425f11219a5f2d9728943c1396082bf971cb81ff6d57a4e04067",
+          "37fe3f69ac6c8319edcc7eaa7712f1117724369da1f103e90d1dbbf76e4b6e83"
+        ]
+      },
+      "ortho": {
+        "tokenizer_hash": "7f25e969fb47990f9ad6728ff8d595e988d6756cf034a10a51913260b05fa4af",
+        "weight_sha256": [
+          "80f59cb9edabedbadef23aa5d79571977c7dc4a182204f9d47c3b848e01745e4"
+        ]
+      },
+      "ouro": {
+        "tokenizer_hash": "fcb808fe5e7642f5299be28aea07fc7f6d4f4364c3ac5e408e15a772cbc8fa8d",
+        "weight_sha256": [
+          "58872a72616c736595b8b7662079c5b12c5a162ec16eae94f21c348dfa9885af"
+        ]
+      },
+      "ouro26": {
+        "tokenizer_hash": "fcb808fe5e7642f5299be28aea07fc7f6d4f4364c3ac5e408e15a772cbc8fa8d",
+        "weight_sha256": [
+          "2fdf9805a3510b7dc82959a2db4872ef767a5bdc55520c6a1b54fc3e463c1bba"
+        ]
+      },
+      "parsmall": {
+        "tokenizer_hash": "e0021e26057088d68047dbe6e77e2ba1c9fe9ae45bae3df9d67d48c82405ea77",
+        "weight_sha256": [
+          "08272806930dc5c2add07f8422bf6a99bd133dee29185ab630be91827868bc7d"
+        ]
+      },
+      "ps": {
+        "tokenizer_hash": "7f25e969fb47990f9ad6728ff8d595e988d6756cf034a10a51913260b05fa4af",
+        "weight_sha256": [
+          "df838101ebc000082fc77b3cc7805bf4152ca08aa9e31714ec490d11e9043f63"
+        ]
+      },
+      "q4": {
+        "tokenizer_hash": "be75606093db2094d7cd20f3c2f385c212750648bd6ea4fb2bf507a6a4c55506",
+        "weight_sha256": [
+          "56c8e75d42dcbbf75b12b508ae35c36cce831d63178f403ba1bc80d8d065e30b"
+        ]
+      },
+      "recsmol": {
+        "tokenizer_hash": "7d27c493c729a66ecefc837280b05d948b1ed50d130eebdbf911b1b36cf38ed7",
+        "weight_sha256": [
+          "693812368b8fa9c3bc7fa5c09d99b5e6fa17f24a352d4ea9eb2f815b58380380"
+        ]
+      },
+      "small": {
+        "tokenizer_hash": "bf346d64f6f0fbcefb4c1b6928a98241467dff36c6fbae5fe1785c4ff90667f4",
+        "weight_sha256": [
+          "e7fd0ec22e3fe4e1b0e2672e16ba6fdf491083c2ffa09099666ce6625fc0a2ca"
+        ]
+      },
+      "think": {
+        "tokenizer_hash": "fcb808fe5e7642f5299be28aea07fc7f6d4f4364c3ac5e408e15a772cbc8fa8d",
+        "weight_sha256": [
+          "6730581fd366f6d1689728c61637520228385cdfc17c0b24f19aa840b00565fb"
+        ]
+      },
+      "think26": {
+        "tokenizer_hash": "fcb808fe5e7642f5299be28aea07fc7f6d4f4364c3ac5e408e15a772cbc8fa8d",
+        "weight_sha256": [
+          "c506a79247dc51fc0400d789365c3d43932f718abce9810f3606ace47d0a3080"
+        ]
+      },
+      "tin": {
+        "tokenizer_hash": "c88bda6bdd84543eadebdf4bd2ec325ae43b71a3ff1fead6a766562c00b29bd8",
+        "weight_sha256": [
+          "6a6b55cedeb2aeaed1bec0dba25485637cb55a63b933605f47e72fa4e4b6e815"
+        ]
+      }
+    }
+  }
+}

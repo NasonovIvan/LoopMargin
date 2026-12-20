@@ -1,0 +1,55 @@
+{
+  "arms": [
+    "margin3",
+    "baldro",
+    "mean",
+    "simnpo"
+  ],
+  "batch": 8,
+  "epochs": 3,
+  "lr": 0.001,
+  "models": {
+    "parsmall": {
+      "after": 7,
+      "held": 3,
+      "inside": 5,
+      "scale": 85,
+      "visible": [
+        4,
+        6
+      ]
+    },
+    "recsmol": {
+      "after": 6,
+      "held": 2,
+      "inside": 4,
+      "scale": 100,
+      "visible": [
+        3,
+        5
+      ]
+    },
+    "small": {
+      "after": 5,
+      "held": 1,
+      "inside": 3,
+      "scale": 70,
+      "visible": [
+        2,
+        4
+      ]
+    }
+  },
+  "rank": 32,
+  "seed": 670271,
+  "splits": [
+    "01",
+    "05",
+    "10"
+  ],
+  "tags": [
+    "small",
+    "parsmall",
+    "recsmol"
+  ]
+}

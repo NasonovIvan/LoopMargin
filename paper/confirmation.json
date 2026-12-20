@@ -1,0 +1,642 @@
+{
+  "tags": [
+    "ink",
+    "olmo",
+    "ouro",
+    "q4",
+    "oll",
+    "former",
+    "tin",
+    "gem",
+    "hs",
+    "huginn",
+    "lat",
+    "llama",
+    "loopt",
+    "m055",
+    "m161",
+    "m290",
+    "mortho",
+    "mpar",
+    "muon",
+    "ortho",
+    "ouro26",
+    "parsmall",
+    "ps",
+    "recsmol",
+    "small",
+    "think",
+    "think26"
+  ],
+  "panels": [
+    "A",
+    "B",
+    "C"
+  ],
+  "arms": [
+    "lm_single",
+    "lm_middle",
+    "lm_early",
+    "bd_single",
+    "bd_middle",
+    "bd_early"
+  ],
+  "seeds": {
+    "test": [
+      2026121811,
+      2026121813,
+      2026121817
+    ]
+  },
+  "groups": {
+    "former": "former",
+    "gem": "huginn_related",
+    "hs": "huginn_related",
+    "huginn": "huginn_related",
+    "ink": "ink",
+    "lat": "lat",
+    "llama": "huginn_related",
+    "loopt": "loopus",
+    "m055": "muon",
+    "m161": "muon",
+    "m290": "muon",
+    "mortho": "huginn_related",
+    "mpar": "huginn_related",
+    "muon": "muon",
+    "oll": "huginn_related",
+    "olmo": "huginn_related",
+    "ortho": "huginn_related",
+    "ouro": "ouro",
+    "ouro26": "ouro",
+    "parsmall": "huginn_related",
+    "ps": "huginn_related",
+    "q4": "loopus",
+    "recsmol": "recsmol",
+    "small": "small",
+    "think": "ouro",
+    "think26": "ouro",
+    "tin": "huginn_related"
+  },
+  "policies": {
+    "former": {
+      "baldro": [
+        0.001,
+        "bd_early"
+      ],
+      "margin3": [
+        0.0015,
+        "extra_margin3"
+      ],
+      "mean": [
+        0.0,
+        "write"
+      ]
+    },
+    "gem": {
+      "baldro": [
+        0.0015,
+        "extra_baldro"
+      ],
+      "margin3": [
+        0.001,
+        "lm_early"
+      ],
+      "mean": [
+        0.001,
+        "extra_mean"
+      ]
+    },
+    "hs": {
+      "baldro": [
+        0.0,
+        "write"
+      ],
+      "margin3": [
+        0.0,
+        "write"
+      ],
+      "mean": [
+        0.0,
+        "write"
+      ]
+    },
+    "huginn": {
+      "baldro": [
+        0.0015,
+        "extra_baldro"
+      ],
+      "margin3": [
+        0.00045,
+        "extra_margin3"
+      ],
+      "mean": [
+        0.00045,
+        "extra_mean"
+      ]
+    },
+    "ink": {
+      "baldro": [
+        0.0015,
+        "extra_baldro"
+      ],
+      "margin3": [
+        0.001,
+        "lm_early"
+      ],
+      "mean": [
+        0.0,
+        "write"
+      ]
+    },
+    "lat": {
+      "baldro": [
+        0.0015,
+        "extra_baldro"
+      ],
+      "margin3": [
+        0.001,
+        "lm_early"
+      ],
+      "mean": [
+        0.001,
+        "extra_mean"
+      ]
+    },
+    "llama": {
+      "baldro": [
+        0.0015,
+        "extra_baldro"
+      ],
+      "margin3": [
+        0.001,
+        "lm_early"
+      ],
+      "mean": [
+        0.001,
+        "extra_mean"
+      ]
+    },
+    "loopt": {
+      "baldro": [
+        0.0015,
+        "extra_baldro"
+      ],
+      "margin3": [
+        0.001,
+        "lm_early"
+      ],
+      "mean": [
+        0.0015,
+        "extra_mean"
+      ]
+    },
+    "m055": {
+      "baldro": [
+        0.0,
+        "write"
+      ],
+      "margin3": [
+        0.0,
+        "write"
+      ],
+      "mean": [
+        0.0,
+        "write"
+      ]
+    },
+    "m161": {
+      "baldro": [
+        0.0,
+        "write"
+      ],
+      "margin3": [
+        0.0,
+        "write"
+      ],
+      "mean": [
+        0.0,
+        "write"
+      ]
+    },
+    "m290": {
+      "baldro": [
+        0.0,
+        "write"
+      ],
+      "margin3": [
+        0.0,
+        "write"
+      ],
+      "mean": [
+        0.0,
+        "write"
+      ]
+    },
+    "mortho": {
+      "baldro": [
+        0.0015,
+        "extra_baldro"
+      ],
+      "margin3": [
+        0.00045,
+        "extra_margin3"
+      ],
+      "mean": [
+        0.001,
+        "extra_mean"
+      ]
+    },
+    "mpar": {
+      "baldro": [
+        0.001,
+        "bd_early"
+      ],
+      "margin3": [
+        0.001,
+        "lm_early"
+      ],
+      "mean": [
+        0.001,
+        "extra_mean"
+      ]
+    },
+    "muon": {
+      "baldro": [
+        0.0,
+        "write"
+      ],
+      "margin3": [
+        0.0,
+        "write"
+      ],
+      "mean": [
+        0.0,
+        "write"
+      ]
+    },
+    "oll": {
+      "baldro": [
+        0.0,
+        "write"
+      ],
+      "margin3": [
+        0.0,
+        "write"
+      ],
+      "mean": [
+        0.0,
+        "write"
+      ]
+    },
+    "olmo": {
+      "baldro": [
+        0.0,
+        "write"
+      ],
+      "margin3": [
+        0.0,
+        "write"
+      ],
+      "mean": [
+        0.0,
+        "write"
+      ]
+    },
+    "ortho": {
+      "baldro": [
+        0.001,
+        "bd_early"
+      ],
+      "margin3": [
+        0.001,
+        "lm_early"
+      ],
+      "mean": [
+        0.001,
+        "extra_mean"
+      ]
+    },
+    "ouro": {
+      "baldro": [
+        0.0,
+        "write"
+      ],
+      "margin3": [
+        0.0,
+        "write"
+      ],
+      "mean": [
+        0.0,
+        "write"
+      ]
+    },
+    "ouro26": {
+      "baldro": [
+        0.0015,
+        "extra_baldro"
+      ],
+      "margin3": [
+        0.0,
+        "write"
+      ],
+      "mean": [
+        0.0015,
+        "extra_mean"
+      ]
+    },
+    "parsmall": {
+      "baldro": [
+        0.001,
+        "bd_early"
+      ],
+      "margin3": [
+        0.001,
+        "lm_early"
+      ],
+      "mean": [
+        0.0,
+        "write"
+      ]
+    },
+    "ps": {
+      "baldro": [
+        0.0015,
+        "extra_baldro"
+      ],
+      "margin3": [
+        0.0,
+        "write"
+      ],
+      "mean": [
+        0.0,
+        "write"
+      ]
+    },
+    "q4": {
+      "baldro": [
+        0.001,
+        "bd_early"
+      ],
+      "margin3": [
+        0.001,
+        "lm_early"
+      ],
+      "mean": [
+        0.001,
+        "extra_mean"
+      ]
+    },
+    "recsmol": {
+      "baldro": [
+        0.0,
+        "write"
+      ],
+      "margin3": [
+        0.0,
+        "write"
+      ],
+      "mean": [
+        0.0,
+        "write"
+      ]
+    },
+    "small": {
+      "baldro": [
+        0.0,
+        "write"
+      ],
+      "margin3": [
+        0.0,
+        "write"
+      ],
+      "mean": [
+        0.0,
+        "write"
+      ]
+    },
+    "think": {
+      "baldro": [
+        0.0,
+        "write"
+      ],
+      "margin3": [
+        0.0,
+        "write"
+      ],
+      "mean": [
+        0.0,
+        "write"
+      ]
+    },
+    "think26": {
+      "baldro": [
+        0.0015,
+        "extra_baldro"
+      ],
+      "margin3": [
+        0.001,
+        "lm_early"
+      ],
+      "mean": [
+        0.0015,
+        "extra_mean"
+      ]
+    },
+    "tin": {
+      "baldro": [
+        0.0015,
+        "extra_baldro"
+      ],
+      "margin3": [
+        0.001,
+        "lm_early"
+      ],
+      "mean": [
+        0.001,
+        "extra_mean"
+      ]
+    }
+  },
+  "bootstrap": 100000,
+  "dev_status": {
+    "former": {
+      "baldro": "ok",
+      "margin3": "ok",
+      "mean": "ok"
+    },
+    "gem": {
+      "baldro": "ok",
+      "margin3": "ok",
+      "mean": "ok"
+    },
+    "hs": {
+      "baldro": "infeasible",
+      "margin3": "infeasible",
+      "mean": "infeasible"
+    },
+    "huginn": {
+      "baldro": "ok",
+      "margin3": "ok",
+      "mean": "ok"
+    },
+    "ink": {
+      "baldro": "ok",
+      "margin3": "ok",
+      "mean": "ok"
+    },
+    "lat": {
+      "baldro": "ok",
+      "margin3": "ok",
+      "mean": "ok"
+    },
+    "llama": {
+      "baldro": "ok",
+      "margin3": "ok",
+      "mean": "ok"
+    },
+    "loopt": {
+      "baldro": "ok",
+      "margin3": "ok",
+      "mean": "ok"
+    },
+    "m055": {
+      "baldro": "missing",
+      "margin3": "missing",
+      "mean": "missing"
+    },
+    "m161": {
+      "baldro": "missing",
+      "margin3": "missing",
+      "mean": "missing"
+    },
+    "m290": {
+      "baldro": "infeasible",
+      "margin3": "infeasible",
+      "mean": "infeasible"
+    },
+    "mortho": {
+      "baldro": "ok",
+      "margin3": "ok",
+      "mean": "ok"
+    },
+    "mpar": {
+      "baldro": "ok",
+      "margin3": "ok",
+      "mean": "ok"
+    },
+    "muon": {
+      "baldro": "missing",
+      "margin3": "missing",
+      "mean": "missing"
+    },
+    "oll": {
+      "baldro": "infeasible",
+      "margin3": "infeasible",
+      "mean": "infeasible"
+    },
+    "olmo": {
+      "baldro": "infeasible",
+      "margin3": "infeasible",
+      "mean": "infeasible"
+    },
+    "ortho": {
+      "baldro": "ok",
+      "margin3": "ok",
+      "mean": "ok"
+    },
+    "ouro": {
+      "baldro": "infeasible",
+      "margin3": "infeasible",
+      "mean": "infeasible"
+    },
+    "ouro26": {
+      "baldro": "ok",
+      "margin3": "ok",
+      "mean": "ok"
+    },
+    "parsmall": {
+      "baldro": "ok",
+      "margin3": "ok",
+      "mean": "ok"
+    },
+    "ps": {
+      "baldro": "ok",
+      "margin3": "infeasible",
+      "mean": "infeasible"
+    },
+    "q4": {
+      "baldro": "ok",
+      "margin3": "ok",
+      "mean": "ok"
+    },
+    "recsmol": {
+      "baldro": "missing",
+      "margin3": "missing",
+      "mean": "missing"
+    },
+    "small": {
+      "baldro": "missing",
+      "margin3": "missing",
+      "mean": "missing"
+    },
+    "think": {
+      "baldro": "infeasible",
+      "margin3": "infeasible",
+      "mean": "infeasible"
+    },
+    "think26": {
+      "baldro": "ok",
+      "margin3": "ok",
+      "mean": "ok"
+    },
+    "tin": {
+      "baldro": "ok",
+      "margin3": "ok",
+      "mean": "ok"
+    }
+  },
+  "offsets": {
+    "bd_early": [
+      -1,
+      0,
+      2
+    ],
+    "bd_middle": [
+      0,
+      1,
+      2
+    ],
+    "bd_single": [
+      0
+    ],
+    "extra_baldro": [
+      -1,
+      0,
+      2
+    ],
+    "extra_margin3": [
+      -1,
+      0,
+      2
+    ],
+    "extra_mean": [
+      -1,
+      0,
+      2
+    ],
+    "lm_early": [
+      -1,
+      0,
+      2
+    ],
+    "lm_middle": [
+      0,
+      1,
+      2
+    ],
+    "lm_single": [
+      0
+    ]
+  },
+  "assignment_seed": 2026121801
+}

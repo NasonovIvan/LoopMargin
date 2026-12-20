@@ -1,0 +1,373 @@
+{
+  "arms": [
+    "early",
+    "middle",
+    "two"
+  ],
+  "batch": 8,
+  "epochs": 3,
+  "lr": 0.001,
+  "models": {
+    "former": {
+      "after": 7,
+      "held": 3,
+      "inside": 5,
+      "scale": 100,
+      "visible": [
+        4,
+        6
+      ]
+    },
+    "gem": {
+      "after": 7,
+      "held": 3,
+      "inside": 5,
+      "scale": 70,
+      "visible": [
+        4,
+        6
+      ]
+    },
+    "hs": {
+      "after": 7,
+      "held": 3,
+      "inside": 5,
+      "scale": 100,
+      "visible": [
+        4,
+        6
+      ]
+    },
+    "huginn": {
+      "after": 19,
+      "held": 15,
+      "inside": 17,
+      "scale": 70,
+      "visible": [
+        16,
+        18
+      ]
+    },
+    "ink": {
+      "after": 5,
+      "held": 1,
+      "inside": 3,
+      "scale": 100,
+      "visible": [
+        2,
+        4
+      ]
+    },
+    "lat": {
+      "after": 5,
+      "held": 1,
+      "inside": 3,
+      "scale": 100,
+      "visible": [
+        2,
+        4
+      ]
+    },
+    "loopt": {
+      "after": 5,
+      "held": 1,
+      "inside": 3,
+      "scale": 100,
+      "visible": [
+        2,
+        4
+      ]
+    },
+    "m161": {
+      "after": 8,
+      "held": 4,
+      "inside": 6,
+      "scale": 100,
+      "visible": [
+        5,
+        7
+      ]
+    },
+    "m290": {
+      "after": 11,
+      "held": 7,
+      "inside": 9,
+      "scale": 100,
+      "visible": [
+        8,
+        10
+      ]
+    },
+    "mpar": {
+      "after": 7,
+      "held": 3,
+      "inside": 5,
+      "scale": 100,
+      "visible": [
+        4,
+        6
+      ]
+    },
+    "muon": {
+      "after": 8,
+      "held": 4,
+      "inside": 6,
+      "scale": 70,
+      "visible": [
+        5,
+        7
+      ]
+    },
+    "oll": {
+      "after": 7,
+      "held": 3,
+      "inside": 5,
+      "scale": 70,
+      "visible": [
+        4,
+        6
+      ]
+    },
+    "olmo": {
+      "after": 7,
+      "held": 3,
+      "inside": 5,
+      "scale": 70,
+      "visible": [
+        4,
+        6
+      ]
+    },
+    "ortho": {
+      "after": 7,
+      "held": 3,
+      "inside": 5,
+      "scale": 100,
+      "visible": [
+        4,
+        6
+      ]
+    },
+    "ouro26": {
+      "after": 6,
+      "held": 2,
+      "inside": 4,
+      "scale": 85,
+      "visible": [
+        3,
+        5
+      ]
+    },
+    "parsmall": {
+      "after": 7,
+      "held": 3,
+      "inside": 5,
+      "scale": 85,
+      "visible": [
+        4,
+        6
+      ]
+    },
+    "ps": {
+      "after": 7,
+      "held": 3,
+      "inside": 5,
+      "scale": 85,
+      "visible": [
+        4,
+        6
+      ]
+    },
+    "recsmol": {
+      "after": 6,
+      "held": 2,
+      "inside": 4,
+      "scale": 100,
+      "visible": [
+        3,
+        5
+      ]
+    },
+    "small": {
+      "after": 5,
+      "held": 1,
+      "inside": 3,
+      "scale": 70,
+      "visible": [
+        2,
+        4
+      ]
+    },
+    "think": {
+      "after": 6,
+      "held": 2,
+      "inside": 4,
+      "scale": 100,
+      "visible": [
+        3,
+        5
+      ]
+    },
+    "think26": {
+      "after": 6,
+      "held": 2,
+      "inside": 4,
+      "scale": 70,
+      "visible": [
+        3,
+        5
+      ]
+    }
+  },
+  "offsets": {
+    "early": [
+      -1,
+      0,
+      2
+    ],
+    "middle": [
+      0,
+      1,
+      2
+    ],
+    "two": [
+      0,
+      2
+    ]
+  },
+  "order": {
+    "former": [
+      "early",
+      "middle",
+      "two"
+    ],
+    "gem": [
+      "middle",
+      "two",
+      "early"
+    ],
+    "hs": [
+      "two",
+      "middle",
+      "early"
+    ],
+    "huginn": [
+      "two",
+      "early",
+      "middle"
+    ],
+    "ink": [
+      "two",
+      "early",
+      "middle"
+    ],
+    "lat": [
+      "early",
+      "two",
+      "middle"
+    ],
+    "loopt": [
+      "early",
+      "middle",
+      "two"
+    ],
+    "m161": [
+      "middle",
+      "early",
+      "two"
+    ],
+    "m290": [
+      "middle",
+      "two",
+      "early"
+    ],
+    "mpar": [
+      "middle",
+      "early",
+      "two"
+    ],
+    "muon": [
+      "two",
+      "early",
+      "middle"
+    ],
+    "oll": [
+      "middle",
+      "early",
+      "two"
+    ],
+    "olmo": [
+      "early",
+      "two",
+      "middle"
+    ],
+    "ortho": [
+      "early",
+      "middle",
+      "two"
+    ],
+    "ouro26": [
+      "two",
+      "middle",
+      "early"
+    ],
+    "parsmall": [
+      "two",
+      "early",
+      "middle"
+    ],
+    "ps": [
+      "early",
+      "two",
+      "middle"
+    ],
+    "recsmol": [
+      "two",
+      "middle",
+      "early"
+    ],
+    "small": [
+      "middle",
+      "two",
+      "early"
+    ],
+    "think": [
+      "early",
+      "middle",
+      "two"
+    ],
+    "think26": [
+      "middle",
+      "two",
+      "early"
+    ]
+  },
+  "rank": 32,
+  "seed": 810331,
+  "splits": [
+    "05"
+  ],
+  "tags": [
+    "former",
+    "lat",
+    "m161",
+    "m290",
+    "muon",
+    "hs",
+    "ortho",
+    "ps",
+    "mpar",
+    "small",
+    "parsmall",
+    "recsmol",
+    "loopt",
+    "olmo",
+    "oll",
+    "gem",
+    "huginn",
+    "ouro26",
+    "think",
+    "think26",
+    "ink"
+  ]
+}

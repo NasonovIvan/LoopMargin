@@ -1,0 +1,35 @@
+{
+  "loopq": {
+    "name": "Thrillcrazyer/Qwen3_1.7B_LoopUS",
+    "sources": [
+      {
+        "name": "model.safetensors",
+        "url": "https://huggingface.co/Thrillcrazyer/Qwen3_1.7B_LoopUS/resolve/5d66726aa98197c1b5876e26339cf393d82b436c/model.safetensors",
+        "sha256": "92aee510e96661b5e7631f10f48584ae1f314c7afbb926d5e02bd75a8ae2b967",
+        "size": 4065655516
+      }
+    ]
+  },
+  "exa": {
+    "name": "Thrillcrazyer/LoopUS_EXAONE-4.0-1.2B",
+    "sources": [
+      {
+        "name": "model.safetensors",
+        "sha256": "431208e995c2c1ea396fdd1217810b4da0acac773dd21d667aca8422ebafee78",
+        "size": 2980391932,
+        "url": "https://huggingface.co/Thrillcrazyer/LoopUS_EXAONE-4.0-1.2B/resolve/c5621aae9eea92834b8693134aa507cf2e0afd02/model.safetensors"
+      }
+    ]
+  },
+  "rec": {
+    "name": "Hippocrene/recurrent-transformer-0.1b-e0.4b",
+    "sources": [
+      {
+        "name": "base.safetensors",
+        "sha256": "348b734cf17d90e74816f27c5c313b35014d14efbb1494af9a37276e61731b59",
+        "size": 440905396,
+        "url": "https://huggingface.co/Hippocrene/recurrent-transformer-0.1b-e0.4b/resolve/1877694c1fcb5c09dda58fda798feee423784c81/base.safetensors"
+      }
+    ]
+  }
+}

@@ -1,0 +1,2 @@
+# Preserve original CSV byte sequences for the numerical release.
+paper/**/*.csv -text whitespace=cr-at-eol

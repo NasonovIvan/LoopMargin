@@ -1,0 +1,55 @@
+{
+  "arms": [
+    "margin3",
+    "baldro",
+    "mean",
+    "simnpo"
+  ],
+  "batch": 8,
+  "epochs": 3,
+  "lr": 0.001,
+  "models": {
+    "ouro26": {
+      "after": 6,
+      "held": 2,
+      "inside": 4,
+      "scale": 85,
+      "visible": [
+        3,
+        5
+      ]
+    },
+    "think": {
+      "after": 6,
+      "held": 2,
+      "inside": 4,
+      "scale": 100,
+      "visible": [
+        3,
+        5
+      ]
+    },
+    "think26": {
+      "after": 6,
+      "held": 2,
+      "inside": 4,
+      "scale": 70,
+      "visible": [
+        3,
+        5
+      ]
+    }
+  },
+  "rank": 32,
+  "seed": 670271,
+  "splits": [
+    "01",
+    "05",
+    "10"
+  ],
+  "tags": [
+    "ouro26",
+    "think",
+    "think26"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "arms": [
+    "margin3",
+    "baldro",
+    "mean",
+    "simnpo"
+  ],
+  "batch": 8,
+  "epochs": 3,
+  "lr": 0.001,
+  "models": {
+    "former": {
+      "after": 7,
+      "held": 3,
+      "inside": 5,
+      "scale": 100,
+      "visible": [
+        4,
+        6
+      ]
+    },
+    "lat": {
+      "after": 5,
+      "held": 1,
+      "inside": 3,
+      "scale": 100,
+      "visible": [
+        2,
+        4
+      ]
+    },
+    "muon": {
+      "after": 8,
+      "held": 4,
+      "inside": 6,
+      "scale": 70,
+      "visible": [
+        5,
+        7
+      ]
+    }
+  },
+  "rank": 32,
+  "seed": 670271,
+  "splits": [
+    "01",
+    "05",
+    "10"
+  ],
+  "tags": [
+    "muon",
+    "former",
+    "lat"
+  ]
+}

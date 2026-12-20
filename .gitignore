@@ -8,3 +8,5 @@ __pycache__/
 *.bin
 .env
 *.partial
+
+/inputs/
